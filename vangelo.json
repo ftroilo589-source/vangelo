@@ -1,42 +1,6 @@
 {
- "generato": "2026-11-29T23:45+01:00",
+ "generato": "2026-11-30T00:47+01:00",
  "giorni": [
-  {
-   "data": "2026-11-29",
-   "celebrazione": "I DOMENICA DI AVVENTO - ANNO B",
-   "tipo": "Domenica",
-   "colore": "viola",
-   "riferimento": "Mc 13,33-37",
-   "vangelo": "In quel tempo, Gesù disse ai suoi discepoli: «Fate attenzione, vegliate, perché non sapete quando è il momento. È come un uomo, che è partito dopo aver lasciato la propria casa e dato il potere ai suoi servi, a ciascuno il suo compito, e ha ordinato al portiere di vegliare.\nVegliate dunque: voi non sapete quando il padrone di casa ritornerà, se alla sera o a mezzanotte o al canto del gallo o al mattino; fate in modo che, giungendo all'improvviso, non vi trovi addormentati.\nQuello che dico a voi, lo dico a tutti: vegliate!».",
-   "letture": [
-    {
-     "nome": "Prima lettura",
-     "fonte": "Dal libro del profeta Isaìa",
-     "testo": ";\n64,2-7\nTu, Signore, sei nostro padre,\nda sempre ti chiami nostro redentore.\nPerché, Signore, ci lasci vagare\nlontano dalle tue vie\ne lasci indurire il nostro cuore,\ncosi che non ti tema?\nRitorna per amore dei tuoi servi,\nper amore delle tribù, tua eredità.\nSe tu squarciassi i cieli e scendessi!\nDavanti a te sussulterebbero i monti.\nQuando tu compivi cose terribili che non attendevamo,\ntu scendesti e davanti a te sussultarono i monti.\nMai si udì parlare da tempi lontani,\norecchio non ha sentito,\nocchio non ha visto\nche un Dio, fuori di te,\nabbia fatto tanto per chi confida in lui.\nTu vai incontro a quelli che praticano con gioia la giustizia\ne si ricordano delle tue vie.\nEcco, tu sei adirato perché abbiamo peccato\ncontro di te da lungo tempo e siamo stati ribelli.\nSiamo divenuti tutti come una cosa impura,\ne come panno immondo sono tutti i nostri atti di giustizia;\ntutti siamo avvizziti come foglie,\nle nostre iniquità ci hanno portato via come il vento.\nNessuno invocava il tuo nome,\nnessuno si risvegliava per stringersi a te;\nperché tu avevi nascosto da noi il tuo volto,\nci avevi messo in balìa della nostra iniquità.\nMa, Signore, tu sei nostro padre;\nnoi siamo argilla e tu colui che ci plasma,\ntutti noi siamo opera delle tue mani."
-    },
-    {
-     "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 79 (80)",
-     "testo": "R.\nSignore, fa' splendere il tuo volto e noi saremo salvi.\nTu, pastore d'Israele, ascolta,\nseduto sui cherubini, risplendi.\nRisveglia la tua potenza\ne vieni a salvarci.\nR.\nDio degli eserciti, ritorna!\nGuarda dal cielo e vedi\ne visita questa vigna,\nproteggi quello che la tua destra ha piantato,\nil figlio dell'uomo che per te hai reso forte.\nR.\nSia la tua mano sull'uomo della tua destra,\nsul figlio dell'uomo che per te hai reso forte.\nDa te mai più ci allontaneremo,\nfacci rivivere e noi invocheremo il tuo nome.\nR."
-    },
-    {
-     "nome": "Seconda lettura",
-     "fonte": "Dalla prima lettera di san Paolo apostolo ai Corìnzi",
-     "testo": "1Cor 1,3-9\nFratelli, grazia a voi e pace da Dio Padre nostro e dal Signore Gesù Cristo!\nRendo grazie continuamente al mio Dio per voi, a motivo della grazia di Dio che vi è stata data in Cristo Gesù, perché in lui siete stati arricchiti di tutti i doni, quelli della parola e quelli della conoscenza.\nLa testimonianza di Cristo si è stabilita tra voi così saldamente che non manca più alcun carisma a voi, che aspettate la manifestazione del Signore nostro Gesù Cristo. Egli vi renderà saldi sino alla fine, irreprensibili nel giorno del Signore nostro Gesù Cristo. Degno di fede è Dio, dal quale siete stati chiamati alla comunione con il Figlio suo Gesù Cristo, Signore nostro!"
-    },
-    {
-     "nome": "Canto al Vangelo",
-     "fonte": "",
-     "testo": "Alleluia, alleluia.\nMostraci, Signore, la tua misericordia\ne donaci la tua salvezza. (Sal 84,8)\nAlleluia."
-    },
-    {
-     "nome": "Vangelo",
-     "fonte": "Dal Vangelo secondo Marco",
-     "testo": "In quel tempo, Gesù disse ai suoi discepoli: «Fate attenzione, vegliate, perché non sapete quando è il momento. È come un uomo, che è partito dopo aver lasciato la propria casa e dato il potere ai suoi servi, a ciascuno il suo compito, e ha ordinato al portiere di vegliare.\nVegliate dunque: voi non sapete quando il padrone di casa ritornerà, se alla sera o a mezzanotte o al canto del gallo o al mattino; fate in modo che, giungendo all'improvviso, non vi trovi addormentati.\nQuello che dico a voi, lo dico a tutti: vegliate!».",
-     "riferimento": "Mc 13,33-37"
-    }
-   ]
-  },
   {
    "data": "2026-11-30",
    "celebrazione": "SANT'ANDREA APOSTOLO - FESTA",
@@ -447,6 +411,42 @@
      "fonte": "Dal Vangelo secondo Matteo",
      "testo": "Mentre scendevano dal monte, i discepoli domandarono a Gesù: «Perché dunque gli scribi dicono che prima deve venire Elìa?».\nEd egli rispose: «Sì, verrà Elìa e ristabilirà ogni cosa. Ma io vi dico: Elìa è già venuto e non l'hanno riconosciuto; anzi, hanno fatto di lui quello che hanno voluto. Così anche il Figlio dell'uomo dovrà soffrire per opera loro».\nAllora i discepoli compresero che egli parlava loro di Giovanni il Battista.",
      "riferimento": "Mt 17,10-13"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "celebrazione": "III DOMENICA DI AVVENTO - ANNO B",
+   "tipo": "Domenica",
+   "colore": "rosa",
+   "riferimento": "Gv 1,6-8",
+   "vangelo": "19-28\nVenne un uomo mandato da Dio:\nil suo nome era Giovanni.\nEgli venne come testimone per dare testimonianza alla luce,\nperché tutti credessero per mezzo di lui.\nNon era lui la luce,\nma doveva dare testimonianza alla luce.\nQuesta è la testimonianza di Giovanni,\nquando i Giudei gli inviarono da Gerusalemme sacerdoti e levìti a interrogarlo:\n«Tu, chi sei?». Egli confessò e non negò. Confessò: «Io non sono il Cristo». Allora gli chiesero: «Chi sei, dunque? Sei tu Elia?». «Non lo sono», disse. «Sei tu il profeta?». «No», rispose. Gli dissero allora: «Chi sei? Perché possiamo dare una risposta a coloro che ci hanno mandato. Che cosa dici di te stesso?».\nRispose: «Io sono voce di uno che grida nel deserto: Rendete diritta la via del Signore, come disse il profeta Isaìa».\nQuelli che erano stati inviati venivano dai farisei.\nEssi lo interrogarono e gli dissero: «Perché dunque tu battezzi, se non sei il Cristo, né Elia, né il profeta?». Giovanni rispose loro: «Io battezzo nell'acqua. In mezzo a voi sta uno che voi non conoscete, colui che viene dopo di me: a lui io non sono degno di slegare il laccio del sandalo».\nQuesto avvenne in Betània, al di là del Giordano, dove Giovanni stava battezzando.",
+   "letture": [
+    {
+     "nome": "Prima lettura",
+     "fonte": "Dal libro del profeta Isaìa",
+     "testo": "10-11\nLo spirito del Signore Dio è su di me,\nperché il Signore mi ha consacrato con l'unzione;\nmi ha mandato a portare il lieto annuncio ai miseri,\na fasciare le piaghe dei cuori spezzati,\na proclamare la libertà degli schiavi,\nla scarcerazione dei prigionieri,\na promulgare l'anno di grazia del Signore.\nIo gioisco pienamente nel Signore,\nla mia anima esulta nel mio Dio,\nperché mi ha rivestito delle vesti della salvezza,\nmi ha avvolto con il mantello della giustizia,\ncome uno sposo si mette il diadema\ne come una sposa si adorna di gioielli.\nPoiché, come la terra produce i suoi germogli\ne come un giardino fa germogliare i suoi semi,\ncosì il Signore Dio farà germogliare la giustizia\ne la lode davanti a tutte le genti."
+    },
+    {
+     "nome": "Salmo responsoriale",
+     "fonte": "",
+     "testo": "Da Lc 1,46-50.53-54\nR.\nLa mia anima esulta nel mio Dio.\nL'anima mia magnifica il Signore\ne il mio spirito esulta in Dio, mio salvatore,\nperché ha guardato l'umiltà della sua serva.\nD'ora in poi tutte le generazioni mi chiameranno beata.\nR.\nGrandi cose ha fatto per me l'Onnipotente\ne Santo è il suo nome;\ndi generazione in generazione la sua misericordia\nper quelli che lo temono.\nR.\nHa ricolmato di beni gli affamati,\nha rimandato i ricchi a mani vuote.\nHa soccorso Israele, suo servo,\nricordandosi della sua misericordia.\nR."
+    },
+    {
+     "nome": "Seconda lettura",
+     "fonte": "Dalla prima lettera di san Paolo apostolo ai Tessalonicési",
+     "testo": "1Ts 5,16-24\nFratelli, siate sempre lieti, pregate ininterrottamente, in ogni cosa rendete grazie: questa infatti è volontà di Dio in Cristo Gesù verso di voi. Non spegnete lo Spirito, non disprezzate le profezie. Vagliate ogni cosa e tenete ciò che è buono. Astenetevi da ogni specie di male. Il Dio della pace vi santifichi interamente, e tutta la vostra persona, spirito, anima e corpo, si conservi irreprensibile per la venuta del Signore nostro Gesù Cristo. Degno di fede è colui che vi chiama: egli farà tutto questo!"
+    },
+    {
+     "nome": "Canto al Vangelo",
+     "fonte": "",
+     "testo": "Alleluia, alleluia.\nLo Spirito del Signore è sopra di me;\nmi ha mandato a portare ai poveri il lieto annuncio. (\nAlleluia."
+    },
+    {
+     "nome": "Vangelo",
+     "fonte": "Dal Vangelo secondo Giovanni",
+     "testo": "19-28\nVenne un uomo mandato da Dio:\nil suo nome era Giovanni.\nEgli venne come testimone per dare testimonianza alla luce,\nperché tutti credessero per mezzo di lui.\nNon era lui la luce,\nma doveva dare testimonianza alla luce.\nQuesta è la testimonianza di Giovanni,\nquando i Giudei gli inviarono da Gerusalemme sacerdoti e levìti a interrogarlo:\n«Tu, chi sei?». Egli confessò e non negò. Confessò: «Io non sono il Cristo». Allora gli chiesero: «Chi sei, dunque? Sei tu Elia?». «Non lo sono», disse. «Sei tu il profeta?». «No», rispose. Gli dissero allora: «Chi sei? Perché possiamo dare una risposta a coloro che ci hanno mandato. Che cosa dici di te stesso?».\nRispose: «Io sono voce di uno che grida nel deserto: Rendete diritta la via del Signore, come disse il profeta Isaìa».\nQuelli che erano stati inviati venivano dai farisei.\nEssi lo interrogarono e gli dissero: «Perché dunque tu battezzi, se non sei il Cristo, né Elia, né il profeta?». Giovanni rispose loro: «Io battezzo nell'acqua. In mezzo a voi sta uno che voi non conoscete, colui che viene dopo di me: a lui io non sono degno di slegare il laccio del sandalo».\nQuesto avvenne in Betània, al di là del Giordano, dove Giovanni stava battezzando.",
+     "riferimento": "Gv 1,6-8"
     }
    ]
   }
