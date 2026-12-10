@@ -1,37 +1,6 @@
 {
- "generato": "2026-12-09T08:37+01:00",
+ "generato": "2026-12-10T11:18+01:00",
  "giorni": [
-  {
-   "data": "2026-12-09",
-   "celebrazione": "MERCOLEDÌ DELLA II SETTIMANA DI AVVENTO",
-   "tipo": "Feria",
-   "colore": "viola",
-   "riferimento": "Mt 11,28-30",
-   "vangelo": "In quel tempo, Gesù disse:\n«Venite a me, voi tutti che siete stanchi e oppressi, e io vi darò ristoro. Prendete il mio giogo sopra di voi e imparate da me, che sono mite e umile di cuore, e troverete ristoro per la vostra vita. Il mio giogo infatti è dolce e il mio peso leggero».",
-   "letture": [
-    {
-     "nome": "Prima lettura",
-     "fonte": "Dal libro del profeta Isaìa",
-     "testo": "«A chi potreste paragonarmi,\nquasi che io gli sia pari?» dice il Santo.\nLevate in alto i vostri occhi e guardate:\nchi ha creato tali cose?\nEgli fa uscire in numero preciso il loro esercito\ne le chiama tutte per nome;\nper la sua onnipotenza e il vigore della sua forza\nnon ne manca alcuna.\nPerché dici, Giacobbe,\ne tu, Israele, ripeti:\n«La mia via è nascosta al Signore\ne il mio diritto è trascurato dal mio Dio»?\nNon lo sai forse?\nNon l'hai udito?\nDio eterno è il Signore,\nche ha creato i confini della terra.\nEgli non si affatica né si stanca,\nla sua intelligenza è inscrutabile.\nEgli dà forza allo stanco\ne moltiplica il vigore allo spossato.\nAnche i giovani faticano e si stancano,\ngli adulti inciampano e cadono;\nma quanti sperano nel Signore riacquistano forza,\nmettono ali come aquile,\ncorrono senza affannarsi,\ncamminano senza stancarsi."
-    },
-    {
-     "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 102 (103)",
-     "testo": "R.\nBenedici il Signore, anima mia.\nBenedici il Signore, anima mia,\nquanto è in me benedica il suo santo nome.\nBenedici il Signore, anima mia,\nnon dimenticare tutti i suoi benefici.\nR.\nEgli perdona tutte le tue colpe,\nguarisce tutte le tue infermità,\nsalva dalla fossa la tua vita,\nti circonda di bontà e misericordia.\nR.\nMisericordioso e pietoso è il Signore,\nlento all'ira e grande nell'amore.\nNon ci tratta secondo i nostri peccati\ne non ci ripaga secondo le nostre colpe.\nR."
-    },
-    {
-     "nome": "Canto al Vangelo",
-     "fonte": "",
-     "testo": "Alleluia, alleluia.\nEcco, viene il Signore a salvare il suo popolo:\nbeati coloro che sono preparati all'incontro.\nAlleluia."
-    },
-    {
-     "nome": "Vangelo",
-     "fonte": "Dal Vangelo secondo Matteo",
-     "testo": "In quel tempo, Gesù disse:\n«Venite a me, voi tutti che siete stanchi e oppressi, e io vi darò ristoro. Prendete il mio giogo sopra di voi e imparate da me, che sono mite e umile di cuore, e troverete ristoro per la vostra vita. Il mio giogo infatti è dolce e il mio peso leggero».",
-     "riferimento": "Mt 11,28-30"
-    }
-   ]
-  },
   {
    "data": "2026-12-10",
    "celebrazione": "GIOVEDÌ DELLA II SETTIMANA DI AVVENTO",
@@ -442,6 +411,37 @@
      "fonte": "Dal Vangelo secondo Luca",
      "testo": "In quel tempo, Maria disse:\n«L'anima mia magnifica il Signore\ne il mio spirito esulta in Dio, mio salvatore,\nperché ha guardato l'umiltà della sua serva.\nD'ora in poi tutte le generazioni mi chiameranno\nbeata.\nGrandi cose ha fatto per me l'Onnipotente\ne Santo è il suo nome;\ndi generazione in generazione la sua misericordia\nper quelli che lo temono.\nHa spiegato la potenza del suo braccio,\nha disperso i superbi nei pensieri del loro cuore;\nha rovesciato i potenti dai troni,\nha innalzato gli umili;\nha ricolmato di beni gli affamati,\nha rimandato i ricchi a mani vuote.\nHa soccorso Israele, suo servo,\nricordandosi della sua misericordia,\ncome aveva detto ai nostri padri,\nper Abramo e la sua discendenza, per sempre».",
      "riferimento": "Lc 1,46-55"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-23",
+   "celebrazione": "Feria propria del 23 Dicembre",
+   "tipo": "Feria",
+   "colore": "viola",
+   "riferimento": "Lc 1,57-66",
+   "vangelo": "In quei giorni, per Elisabetta si compì il tempo del parto e diede alla luce un figlio. I vicini e i parenti udirono che il Signore aveva manifestato in lei la sua grande misericordia, e si rallegravano con lei.\nOtto giorni dopo vennero per circoncidere il bambino e volevano chiamarlo con il nome di suo padre, Zaccarìa. Ma sua madre intervenne: «No, si chiamerà Giovanni». Le dissero: «Non c'è nessuno della tua parentela che si chiami con questo nome».\nAllora domandavano con cenni a suo padre come voleva che si chiamasse. Egli chiese una tavoletta e scrisse: «Giovanni è il suo nome». Tutti furono meravigliati. All'istante gli si aprì la bocca e gli si sciolse la lingua, e parlava benedicendo Dio.\nTutti i loro vicini furono presi da timore, e per tutta la regione montuosa della Giudea si discorreva di tutte queste cose. Tutti coloro che le udivano, le custodivano in cuor loro, dicendo: «Che sarà mai questo bambino?». E davvero la mano del Signore era con lui.",
+   "letture": [
+    {
+     "nome": "Prima lettura",
+     "fonte": "Dal libro del profeta Malachìa",
+     "testo": "23-24\nCosì dice il Signore:\n«Ecco, io manderò un mio messaggero a preparare la via davanti a me e subito entrerà nel suo tempio il Signore che voi cercate; e l'angelo dell'alleanza, che voi sospirate, eccolo venire, dice il Signore degli eserciti.\nChi sopporterà il giorno della sua venuta? Chi resisterà al suo apparire? Egli è come il fuoco del fonditore e come la lisciva dei lavandai. Siederà per fondere e purificare l'argento; purificherà i figli di Levi, li affinerà come oro e argento, perché possano offrire al Signore un'offerta secondo giustizia. Allora l'offerta di Giuda e di Gerusalemme sarà gradita al Signore come nei giorni antichi, come negli anni lontani.\nEcco, io invierò il profeta Elìa prima che giunga\nil giorno grande e terribile del Signore:\negli convertirà il cuore dei padri verso i figli\ne il cuore dei figli verso i padri,\nperché io, venendo,\nnon colpisca\nla terra con lo sterminio»."
+    },
+    {
+     "nome": "Salmo responsoriale",
+     "fonte": "Dal Sal 24 (25)",
+     "testo": "R.\nLeviamo il capo: è vicina la nostra salvezza.\nFammi conoscere, Signore, le tue vie,\ninsegnami i tuoi sentieri.\nGuidami nella tua fedeltà e istruiscimi,\nperché sei tu il Dio della mia salvezza.\nR.\nBuono e retto è il Signore,\nindica ai peccatori la via giusta;\nguida i poveri secondo giustizia,\ninsegna ai poveri la sua via.\nR.\nTutti i sentieri del Signore sono amore e fedeltà\nper chi custodisce la sua alleanza e i suoi precetti.\nIl Signore si confida con chi lo teme:\ngli fa conoscere la sua alleanza.\nR."
+    },
+    {
+     "nome": "Canto al Vangelo",
+     "fonte": "",
+     "testo": "Alleluia, alleluia.\nO Emmanuele, Dio con noi,\nattesa dei popoli e loro liberatore:\nvieni a salvarci con la tua presenza.\nAlleluia."
+    },
+    {
+     "nome": "Vangelo",
+     "fonte": "Dal Vangelo secondo Luca",
+     "testo": "In quei giorni, per Elisabetta si compì il tempo del parto e diede alla luce un figlio. I vicini e i parenti udirono che il Signore aveva manifestato in lei la sua grande misericordia, e si rallegravano con lei.\nOtto giorni dopo vennero per circoncidere il bambino e volevano chiamarlo con il nome di suo padre, Zaccarìa. Ma sua madre intervenne: «No, si chiamerà Giovanni». Le dissero: «Non c'è nessuno della tua parentela che si chiami con questo nome».\nAllora domandavano con cenni a suo padre come voleva che si chiamasse. Egli chiese una tavoletta e scrisse: «Giovanni è il suo nome». Tutti furono meravigliati. All'istante gli si aprì la bocca e gli si sciolse la lingua, e parlava benedicendo Dio.\nTutti i loro vicini furono presi da timore, e per tutta la regione montuosa della Giudea si discorreva di tutte queste cose. Tutti coloro che le udivano, le custodivano in cuor loro, dicendo: «Che sarà mai questo bambino?». E davvero la mano del Signore era con lui.",
+     "riferimento": "Lc 1,57-66"
     }
    ]
   }
