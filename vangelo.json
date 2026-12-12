@@ -1,37 +1,6 @@
 {
- "generato": "2026-12-11T12:59+01:00",
+ "generato": "2026-12-12T12:48+01:00",
  "giorni": [
-  {
-   "data": "2026-12-11",
-   "celebrazione": "Venerdì della II settimana di Avvento",
-   "tipo": "Feria",
-   "colore": "viola",
-   "riferimento": "Mt 11,16-19",
-   "vangelo": "In quel tempo, Gesù disse alle folle:\n«A chi posso paragonare questa generazione? È simile a bambini che stanno seduti in piazza e, rivolti ai compagni, gridano:\n\"Vi abbiamo suonato il flauto e non avete ballato, abbiamo cantato un lamento e non vi siete battuti il petto!\".\nÈ venuto Giovanni, che non mangia e non beve, e dicono: \"È indemoniato\". È venuto il Figlio dell'uomo, che mangia e beve, e dicono: \"Ecco, è un mangione e un beone, un amico di pubblicani e di peccatori\".\nMa la sapienza è stata riconosciuta giusta per le opere che essa compie».",
-   "letture": [
-    {
-     "nome": "Prima lettura",
-     "fonte": "Dal libro del profeta Isaia",
-     "testo": "Così dice il Signore, tuo redentore,\nil Santo d'Israele:\n«Io sono il Signore, tuo Dio,\nche ti insegno per il tuo bene,\nche ti guido per la strada su cui devi andare.\nSe avessi prestato attenzione ai miei comandi,\nil tuo benessere sarebbe come un fiume,\nla tua giustizia come le onde del mare.\nLa tua discendenza sarebbe come la sabbia\ne i nati dalle tue viscere come i granelli d'arena.\nNon sarebbe mai radiato né cancellato\nil suo nome davanti a me»."
-    },
-    {
-     "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 1",
-     "testo": "R.\nChi ti segue, Signore, avrà la luce della vita.\nBeato l'uomo che non entra nel consiglio dei malvagi,\nnon resta nella via dei peccatori\ne non siede in compagnia degli arroganti,\nma nella legge del Signore trova la sua gioia,\nla sua legge medita giorno e notte.\nR\nÈ come albero piantato lungo corsi d'acqua,\nche dà frutto a suo tempo:\nle sue foglie non appassiscono\ne tutto quello che fa, riesce bene.\nR.\nNon così, non così i malvagi,\nma come pula che il vento disperde;\npoiché il Signore veglia sul cammino dei giusti,\nmentre la via dei malvagi va in rovina.\nR."
-    },
-    {
-     "nome": "Canto al Vangelo",
-     "fonte": "",
-     "testo": "Alleluia, alleluia.\nIl Signore viene, andiamogli incontro:\negli è il principe della pace.\nAlleluia."
-    },
-    {
-     "nome": "Vangelo",
-     "fonte": "Dal Vangelo secondo Matteo",
-     "testo": "In quel tempo, Gesù disse alle folle:\n«A chi posso paragonare questa generazione? È simile a bambini che stanno seduti in piazza e, rivolti ai compagni, gridano:\n\"Vi abbiamo suonato il flauto e non avete ballato, abbiamo cantato un lamento e non vi siete battuti il petto!\".\nÈ venuto Giovanni, che non mangia e non beve, e dicono: \"È indemoniato\". È venuto il Figlio dell'uomo, che mangia e beve, e dicono: \"Ecco, è un mangione e un beone, un amico di pubblicani e di peccatori\".\nMa la sapienza è stata riconosciuta giusta per le opere che essa compie».",
-     "riferimento": "Mt 11,16-19"
-    }
-   ]
-  },
   {
    "data": "2026-12-12",
    "celebrazione": "SABATO DELLA II SETTIMANA DI AVVENTO",
@@ -53,7 +22,7 @@
     {
      "nome": "Canto al Vangelo",
      "fonte": "",
-     "testo": "Alleluia, alleluia.\nPreparate la via del Signore,\nraddrizzate i suoi sentieri!\nOgni uomo vedrà la salvezza di Dio! (\nAlleluia."
+     "testo": "Alleluia, alleluia.\nPreparate la via del Signore,\nraddrizzate i suoi sentieri!\nOgni uomo vedrà la salvezza di Dio. (\nAlleluia."
     },
     {
      "nome": "Vangelo",
@@ -69,7 +38,7 @@
    "tipo": "Domenica",
    "colore": "rosa",
    "riferimento": "Gv 1,6-8",
-   "vangelo": "19-28\nVenne un uomo mandato da Dio:\nil suo nome era Giovanni.\nEgli venne come testimone per dare testimonianza alla luce,\nperché tutti credessero per mezzo di lui.\nNon era lui la luce,\nma doveva dare testimonianza alla luce.\nQuesta è la testimonianza di Giovanni,\nquando i Giudei gli inviarono da Gerusalemme sacerdoti e levìti a interrogarlo:\n«Tu, chi sei?». Egli confessò e non negò. Confessò: «Io non sono il Cristo». Allora gli chiesero: «Chi sei, dunque? Sei tu Elia?». «Non lo sono», disse. «Sei tu il profeta?». «No», rispose. Gli dissero allora: «Chi sei? Perché possiamo dare una risposta a coloro che ci hanno mandato. Che cosa dici di te stesso?».\nRispose: «Io sono voce di uno che grida nel deserto: Rendete diritta la via del Signore, come disse il profeta Isaìa».\nQuelli che erano stati inviati venivano dai farisei.\nEssi lo interrogarono e gli dissero: «Perché dunque tu battezzi, se non sei il Cristo, né Elia, né il profeta?». Giovanni rispose loro: «Io battezzo nell'acqua. In mezzo a voi sta uno che voi non conoscete, colui che viene dopo di me: a lui io non sono degno di slegare il laccio del sandalo».\nQuesto avvenne in Betània, al di là del Giordano, dove Giovanni stava battezzando.",
+   "vangelo": "19-28\nVenne un uomo mandato da Dio:\nil suo nome era Giovanni.\nEgli venne come testimone\nper dare testimonianza alla luce,\nperché tutti credessero per mezzo di lui.\nNon era lui la luce,\nma doveva dare testimonianza alla luce.\nQuesta è la testimonianza di Giovanni,\nquando i Giudei gli inviarono da Gerusalemme sacerdoti e levìti a interrogarlo: «Tu, chi sei?». Egli confessò e non negò. Confessò: «Io non sono il Cristo». Allora gli chiesero: «Chi sei, dunque? Sei tu Elia?». «Non lo sono», disse. «Sei tu il profeta?». «No», rispose. Gli dissero allora: «Chi sei? Perché possiamo dare una risposta a coloro che ci hanno mandato. Che cosa dici di te stesso?». Rispose: «Io sono voce di uno che grida nel deserto: Rendete diritta la via del Signore, come disse il profeta Isaìa».\nQuelli che erano stati inviati venivano dai farisei. Essi lo interrogarono e gli dissero: «Perché dunque tu battezzi, se non sei il Cristo, né Elia, né il profeta?». Giovanni rispose loro: «Io battezzo nell'acqua. In mezzo a voi sta uno che voi non conoscete, colui che viene dopo di me: a lui io non sono degno di slegare il laccio del sandalo».\nQuesto avvenne in Betània, al di là del Giordano, dove Giovanni stava battezzando.",
    "letture": [
     {
      "nome": "Prima lettura",
@@ -79,22 +48,22 @@
     {
      "nome": "Salmo responsoriale",
      "fonte": "",
-     "testo": "Da Lc 1,46-50.53-54\nR.\nLa mia anima esulta nel mio Dio.\nL'anima mia magnifica il Signore\ne il mio spirito esulta in Dio, mio salvatore,\nperché ha guardato l'umiltà della sua serva.\nD'ora in poi tutte le generazioni mi chiameranno beata.\nR.\nGrandi cose ha fatto per me l'Onnipotente\ne Santo è il suo nome;\ndi generazione in generazione la sua misericordia\nper quelli che lo temono.\nR.\nHa ricolmato di beni gli affamati,\nha rimandato i ricchi a mani vuote.\nHa soccorso Israele, suo servo,\nricordandosi della sua misericordia.\nR."
+     "testo": "Da Lc 1,46-54\nR.\nLa mia anima esulta nel mio Dio.\nL'anima mia magnifica il Signore\ne il mio spirito esulta in Dio, mio salvatore,\nperché ha guardato l'umiltà della sua serva.\nD'ora in poi tutte le generazioni mi chiameranno beata.\nR.\nGrandi cose ha fatto per me l'Onnipotente\ne Santo è il suo nome;\ndi generazione in generazione la sua misericordia\nper quelli che lo temono.\nR.\nHa ricolmato di beni gli affamati,\nha rimandato i ricchi a mani vuote.\nHa soccorso Israele, suo servo,\nricordandosi della sua misericordia.\nR."
     },
     {
      "nome": "Seconda lettura",
      "fonte": "Dalla prima lettera di san Paolo apostolo ai Tessalonicési",
-     "testo": "1Ts 5,16-24\nFratelli, siate sempre lieti, pregate ininterrottamente, in ogni cosa rendete grazie: questa infatti è volontà di Dio in Cristo Gesù verso di voi. Non spegnete lo Spirito, non disprezzate le profezie. Vagliate ogni cosa e tenete ciò che è buono. Astenetevi da ogni specie di male. Il Dio della pace vi santifichi interamente, e tutta la vostra persona, spirito, anima e corpo, si conservi irreprensibile per la venuta del Signore nostro Gesù Cristo. Degno di fede è colui che vi chiama: egli farà tutto questo!"
+     "testo": "1Ts 5,16-24\nFratelli, siate sempre lieti, pregate ininterrottamente, in ogni cosa rendete grazie: questa infatti è volontà di Dio in Cristo Gesù verso di voi.\nNon spegnete lo Spirito, non disprezzate le profezie. Vagliate ogni cosa e tenete ciò che è buono. Astenetevi da ogni specie di male.\nIl Dio della pace vi santifichi interamente, e tutta la vostra persona, spirito, anima e corpo, si conservi irreprensibile per la venuta del Signore nostro Gesù Cristo. Degno di fede è colui che vi chiama: egli farà tutto questo!"
     },
     {
      "nome": "Canto al Vangelo",
      "fonte": "",
-     "testo": "Alleluia, alleluia.\nLo Spirito del Signore è sopra di me;\nmi ha mandato a portare ai poveri il lieto annuncio. (\nAlleluia."
+     "testo": "Alleluia, alleluia.\nLo Spirito del Signore è sopra di me,\nmi ha mandato a portare ai poveri il lieto annuncio. (\n(cit. in\nAlleluia."
     },
     {
      "nome": "Vangelo",
      "fonte": "Dal Vangelo secondo Giovanni",
-     "testo": "19-28\nVenne un uomo mandato da Dio:\nil suo nome era Giovanni.\nEgli venne come testimone per dare testimonianza alla luce,\nperché tutti credessero per mezzo di lui.\nNon era lui la luce,\nma doveva dare testimonianza alla luce.\nQuesta è la testimonianza di Giovanni,\nquando i Giudei gli inviarono da Gerusalemme sacerdoti e levìti a interrogarlo:\n«Tu, chi sei?». Egli confessò e non negò. Confessò: «Io non sono il Cristo». Allora gli chiesero: «Chi sei, dunque? Sei tu Elia?». «Non lo sono», disse. «Sei tu il profeta?». «No», rispose. Gli dissero allora: «Chi sei? Perché possiamo dare una risposta a coloro che ci hanno mandato. Che cosa dici di te stesso?».\nRispose: «Io sono voce di uno che grida nel deserto: Rendete diritta la via del Signore, come disse il profeta Isaìa».\nQuelli che erano stati inviati venivano dai farisei.\nEssi lo interrogarono e gli dissero: «Perché dunque tu battezzi, se non sei il Cristo, né Elia, né il profeta?». Giovanni rispose loro: «Io battezzo nell'acqua. In mezzo a voi sta uno che voi non conoscete, colui che viene dopo di me: a lui io non sono degno di slegare il laccio del sandalo».\nQuesto avvenne in Betània, al di là del Giordano, dove Giovanni stava battezzando.",
+     "testo": "19-28\nVenne un uomo mandato da Dio:\nil suo nome era Giovanni.\nEgli venne come testimone\nper dare testimonianza alla luce,\nperché tutti credessero per mezzo di lui.\nNon era lui la luce,\nma doveva dare testimonianza alla luce.\nQuesta è la testimonianza di Giovanni,\nquando i Giudei gli inviarono da Gerusalemme sacerdoti e levìti a interrogarlo: «Tu, chi sei?». Egli confessò e non negò. Confessò: «Io non sono il Cristo». Allora gli chiesero: «Chi sei, dunque? Sei tu Elia?». «Non lo sono», disse. «Sei tu il profeta?». «No», rispose. Gli dissero allora: «Chi sei? Perché possiamo dare una risposta a coloro che ci hanno mandato. Che cosa dici di te stesso?». Rispose: «Io sono voce di uno che grida nel deserto: Rendete diritta la via del Signore, come disse il profeta Isaìa».\nQuelli che erano stati inviati venivano dai farisei. Essi lo interrogarono e gli dissero: «Perché dunque tu battezzi, se non sei il Cristo, né Elia, né il profeta?». Giovanni rispose loro: «Io battezzo nell'acqua. In mezzo a voi sta uno che voi non conoscete, colui che viene dopo di me: a lui io non sono degno di slegare il laccio del sandalo».\nQuesto avvenne in Betània, al di là del Giordano, dove Giovanni stava battezzando.",
      "riferimento": "Gv 1,6-8"
     }
    ]
@@ -447,6 +416,42 @@
      "fonte": "Dal Vangelo secondo Matteo",
      "testo": "Genealogia di Gesù Cristo figlio di Davide, figlio di Abramo.\nAbramo generò Isacco, Isacco generò Giacobbe, Giacobbe generò Giuda e i suoi fratelli, Giuda generò Fares e Zara da Tamar, Fares generò Esrom, Esrom generò Aram, Aram generò Aminadàb, Aminadàb generò Naassòn, Naassòn generò Salmon, Salmon generò Booz da Racab, Booz generò Obed da Rut, Obed generò Iesse, Iesse generò il re Davide.\nDavide generò Salomone da quella che era stata la moglie di Urìa, Salomone generò Roboamo, Roboamo generò Abìa, Abìa generò Asaf, Asaf generò Giòsafat, Giòsafat generò Ioram, Ioram generò Ozìa, Ozìa generò Ioatàm, Ioatàm generò Àcaz, Àcaz generò Ezechìa, Ezechìa generò Manasse, Manasse generò Amos, Amos generò Giosìa, Giosìa generò Ieconìa e i suoi fratelli, al tempo della deportazione in Babilonia.\nDopo la deportazione in Babilonia, Ieconìa generò Salatièl, Salatièl generò Zorobabele, Zorobabele generò Abiùd, Abiùd generò Eliachìm, Eliachìm generò Azor, Azor generò Sadoc, Sadoc generò Achim, Achim generò Eliùd, Eliùd generò Eleàzar, Eleàzar generò Mattan, Mattan generò Giacobbe, Giacobbe generò Giuseppe, lo sposo di Maria, dalla quale è nato Gesù, chiamato Cristo.\nIn tal modo, tutte le generazioni da Abramo a Davide sono quattordici, da Davide fino alla deportazione in Babilonia quattordici, dalla deportazione in Babilonia a Cristo quattordici.\nCosì fu generato Gesù Cristo: sua madre Maria, essendo promessa sposa di Giuseppe, prima che andassero a vivere insieme si trovò incinta per opera dello Spirito Santo. Giuseppe suo sposo, poiché era uomo giusto e non voleva accusarla pubblicamente, pensò di ripudiarla in segreto.\nMentre però stava considerando queste cose, ecco, gli apparve in sogno un angelo del Signore e gli disse: «Giuseppe, figlio di Davide, non temere di prendere con te Maria, tua sposa. Infatti il bambino che è generato in lei viene dallo Spirito Santo; ella darà alla luce un figlio e tu lo chiamerai Gesù: egli infatti salverà il suo popolo dai suoi peccati».\nTutto questo è avvenuto perché si compisse ciò che era stato detto dal Signore per mezzo del profeta: «Ecco, la vergine concepirà e darà alla luce un figlio: a lui sarà dato il nome di Emmanuele», che significa «Dio con noi».\nQuando si destò dal sonno, Giuseppe fece come gli aveva ordinato l’angelo del Signore e prese con sé la sua sposa; senza che egli la conoscesse, ella diede alla luce un figlio ed egli lo chiamò Gesù.",
      "riferimento": "Mt 1,1-25"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-25",
+   "celebrazione": "NATALE DEL SIGNORE  – SOLENNITÀ",
+   "tipo": "Solennità",
+   "colore": "bianco",
+   "riferimento": "Lc 2,1-14",
+   "vangelo": "In quei giorni un decreto di Cesare Augusto ordinò che si facesse il censimento di tutta la terra. Questo primo censimento fu fatto quando Quirinio era governatore della Siria. Tutti andavano a farsi censire, ciascuno nella propria città.\nAnche Giuseppe, dalla Galilea, dalla città di Nàzaret, salì in Giudea alla città di Davide chiamata Betlemme: egli apparteneva infatti alla casa e alla famiglia di Davide. Doveva farsi censire insieme a Maria, sua sposa, che era incinta.\nMentre si trovavano in quel luogo, si compirono per lei i giorni del parto. Diede alla luce il suo figlio primogenito, lo avvolse in fasce e lo pose in una mangiatoia, perché per loro non c’era posto nell’alloggio.\nC’erano in quella regione alcuni pastori che, pernottando all’aperto, vegliavano tutta la notte facendo la guardia al loro gregge. Un angelo del Signore si presentò a loro e la gloria del Signore li avvolse di luce. Essi furono presi da grande timore, ma l’angelo disse loro: «Non temete: ecco, vi annuncio una grande gioia, che sarà di tutto il popolo: oggi, nella città di Davide, è nato per voi un Salvatore, che è Cristo Signore. Questo per voi il segno: troverete un bambino avvolto in fasce, adagiato in una mangiatoia».\nE subito apparve con l’angelo una moltitudine dell’esercito celeste, che lodava Dio e diceva:\n«Gloria a Dio nel più alto dei cieli\ne sulla terra pace agli uomini, che egli ama».",
+   "letture": [
+    {
+     "nome": "Prima lettura",
+     "fonte": "Dal libro del profeta Isaìa",
+     "testo": "Il popolo che camminava nelle tenebre\nha visto una grande luce;\nsu coloro che abitavano in terra tenebrosa\nuna luce rifulse.\nHai moltiplicato la gioia,\nhai aumentato la letizia.\nGioiscono davanti a te\ncome si gioisce quando si miete\ne come si esulta quando si divide la preda.\nPerché tu hai spezzato il giogo che l’opprimeva,\nla sbarra sulle sue spalle,\ne il bastone del suo aguzzino,\ncome nel giorno di Màdian.\nPerché ogni calzatura di soldato che marciava rimbombando\ne ogni mantello intriso di sangue\nsaranno bruciati, dati in pasto al fuoco.\nPerché un bambino è nato per noi,\nci è stato dato un figlio.\nSulle sue spalle è il potere\ne il suo nome sarà:\nConsigliere mirabile, Dio potente,\nPadre per sempre, Principe della pace.\nGrande sarà il suo potere\ne la pace non avrà fine\nsul trono di Davide e sul suo regno,\nche egli viene a consolidare e rafforzare\ncon il diritto e la giustizia, ora e per sempre.\nQuesto farà lo zelo del Signore degli eserciti."
+    },
+    {
+     "nome": "Salmo responsoriale",
+     "fonte": "Dal Sal 95 (96)",
+     "testo": "R.\nOggi è nato per noi il Salvatore.\nCantate al Signore un canto nuovo,\ncantate al Signore, uomini di tutta la terra.\nCantate al Signore, benedite il suo nome.\nR.\nAnnunciate di giorno in giorno la sua salvezza.\nIn mezzo alle genti narrate la sua gloria,\na tutti i popoli dite le sue meraviglie.\nR.\nGioiscano i cieli, esulti la terra,\nrisuoni il mare e quanto racchiude;\nsia in festa la campagna e quanto contiene,\nacclamino tutti gli alberi della foresta.\nR.\nDavanti al Signore che viene:\nsì, egli viene a giudicare la terra;\ngiudicherà il mondo con giustizia\ne nella sua fedeltà i popoli.\nR."
+    },
+    {
+     "nome": "Seconda lettura",
+     "fonte": "Dalla lettera di san Paolo apostolo a Tito",
+     "testo": "Figlio mio, è apparsa la grazia di Dio, che porta salvezza a tutti gli uomini e ci insegna a rinnegare l’empietà e i desideri mondani e a vivere in questo mondo con sobrietà, con giustizia e con pietà, nell’attesa della beata speranza e della manifestazione della gloria del nostro grande Dio e salvatore Gesù Cristo.\nEgli ha dato se stesso per noi, per riscattarci da ogni iniquità e formare per sé un popolo puro che gli appartenga, pieno di zelo per le opere buone."
+    },
+    {
+     "nome": "Canto al Vangelo",
+     "fonte": "",
+     "testo": "Alleluia, alleluia.\nVi annuncio una grande gioia:\noggi è nato per voi un Salvatore, Cristo Signore. (\nAlleluia."
+    },
+    {
+     "nome": "Vangelo",
+     "fonte": "Dal Vangelo secondo Luca",
+     "testo": "In quei giorni un decreto di Cesare Augusto ordinò che si facesse il censimento di tutta la terra. Questo primo censimento fu fatto quando Quirinio era governatore della Siria. Tutti andavano a farsi censire, ciascuno nella propria città.\nAnche Giuseppe, dalla Galilea, dalla città di Nàzaret, salì in Giudea alla città di Davide chiamata Betlemme: egli apparteneva infatti alla casa e alla famiglia di Davide. Doveva farsi censire insieme a Maria, sua sposa, che era incinta.\nMentre si trovavano in quel luogo, si compirono per lei i giorni del parto. Diede alla luce il suo figlio primogenito, lo avvolse in fasce e lo pose in una mangiatoia, perché per loro non c’era posto nell’alloggio.\nC’erano in quella regione alcuni pastori che, pernottando all’aperto, vegliavano tutta la notte facendo la guardia al loro gregge. Un angelo del Signore si presentò a loro e la gloria del Signore li avvolse di luce. Essi furono presi da grande timore, ma l’angelo disse loro: «Non temete: ecco, vi annuncio una grande gioia, che sarà di tutto il popolo: oggi, nella città di Davide, è nato per voi un Salvatore, che è Cristo Signore. Questo per voi il segno: troverete un bambino avvolto in fasce, adagiato in una mangiatoia».\nE subito apparve con l’angelo una moltitudine dell’esercito celeste, che lodava Dio e diceva:\n«Gloria a Dio nel più alto dei cieli\ne sulla terra pace agli uomini, che egli ama».",
+     "riferimento": "Lc 2,1-14"
     }
    ]
   }
