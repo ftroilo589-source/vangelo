@@ -1,37 +1,6 @@
 {
- "generato": "2026-12-12T13:16+01:00",
+ "generato": "2026-12-13T10:33+01:00",
  "giorni": [
-  {
-   "data": "2026-12-12",
-   "celebrazione": "SABATO DELLA II SETTIMANA DI AVVENTO",
-   "tipo": "Feria",
-   "colore": "viola",
-   "riferimento": "Mt 17,10-13",
-   "vangelo": "Mentre scendevano dal monte, i discepoli domandarono a Gesù: «Perché dunque gli scribi dicono che prima deve venire Elìa?».\nEd egli rispose: «Sì, verrà Elìa e ristabilirà ogni cosa. Ma io vi dico: Elìa è già venuto e non l'hanno riconosciuto; anzi, hanno fatto di lui quello che hanno voluto. Così anche il Figlio dell'uomo dovrà soffrire per opera loro».\nAllora i discepoli compresero che egli parlava loro di Giovanni il Battista.",
-   "letture": [
-    {
-     "nome": "Prima lettura",
-     "fonte": "Dal libro del Siràcide",
-     "testo": "9-11\n(NV) [gr.\n48,1-4\n9-11b\n]\nIn quei giorni, sorse Elìa profeta, come un fuoco;\nla sua parola bruciava come fiaccola.\nEgli fece venire su di loro la carestia\ne con zelo li ridusse a pochi.\nPer la parola del Signore chiuse il cielo\ne così fece scendere per tre volte il fuoco.\nCome ti rendesti glorioso, Elìa, con i tuoi prodigi!\nE chi può vantarsi di esserti uguale?\nTu sei stato assunto in un turbine di fuoco,\nsu un carro di cavalli di fuoco;\ntu sei stato designato a rimproverare i tempi futuri,\nper placare l'ira prima che divampi,\nper ricondurre il cuore del padre verso il figlio\ne ristabilire le tribù di Giacobbe.\nBeati coloro che ti hanno visto\ne si sono addormentati nell'amore."
-    },
-    {
-     "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 79 (80)",
-     "testo": "R.\nFa' splendere il tuo volto, Signore, e noi saremo salvi.\nTu, pastore d'Israele, ascolta.\nSeduto sui cherubini, risplendi.\nRisveglia la tua potenza\ne vieni a salvarci.\nR.\nDio degli eserciti, ritorna!\nGuarda dal cielo e vedi\ne visita questa vigna,\nproteggi quello che la tua destra ha piantato,\nil figlio dell'uomo che per te hai reso forte.\nR.\nSia la tua mano sull'uomo della tua destra,\nsul figlio dell'uomo che per te hai reso forte.\nDa te mai più ci allontaneremo,\nfacci rivivere e noi invocheremo il tuo nome.\nR."
-    },
-    {
-     "nome": "Canto al Vangelo",
-     "fonte": "",
-     "testo": "Alleluia, alleluia.\nPreparate la via del Signore,\nraddrizzate i suoi sentieri!\nOgni uomo vedrà la salvezza di Dio. (\nAlleluia."
-    },
-    {
-     "nome": "Vangelo",
-     "fonte": "Dal Vangelo secondo Matteo",
-     "testo": "Mentre scendevano dal monte, i discepoli domandarono a Gesù: «Perché dunque gli scribi dicono che prima deve venire Elìa?».\nEd egli rispose: «Sì, verrà Elìa e ristabilirà ogni cosa. Ma io vi dico: Elìa è già venuto e non l'hanno riconosciuto; anzi, hanno fatto di lui quello che hanno voluto. Così anche il Figlio dell'uomo dovrà soffrire per opera loro».\nAllora i discepoli compresero che egli parlava loro di Giovanni il Battista.",
-     "riferimento": "Mt 17,10-13"
-    }
-   ]
-  },
   {
    "data": "2026-12-13",
    "celebrazione": "III DOMENICA DI AVVENTO - ANNO B",
@@ -452,6 +421,37 @@
      "fonte": "Dal Vangelo secondo Luca",
      "testo": "In quei giorni un decreto di Cesare Augusto ordinò che si facesse il censimento di tutta la terra. Questo primo censimento fu fatto quando Quirinio era governatore della Siria. Tutti andavano a farsi censire, ciascuno nella propria città.\nAnche Giuseppe, dalla Galilea, dalla città di Nàzaret, salì in Giudea alla città di Davide chiamata Betlemme: egli apparteneva infatti alla casa e alla famiglia di Davide. Doveva farsi censire insieme a Maria, sua sposa, che era incinta.\nMentre si trovavano in quel luogo, si compirono per lei i giorni del parto. Diede alla luce il suo figlio primogenito, lo avvolse in fasce e lo pose in una mangiatoia, perché per loro non c’era posto nell’alloggio.\nC’erano in quella regione alcuni pastori che, pernottando all’aperto, vegliavano tutta la notte facendo la guardia al loro gregge. Un angelo del Signore si presentò a loro e la gloria del Signore li avvolse di luce. Essi furono presi da grande timore, ma l’angelo disse loro: «Non temete: ecco, vi annuncio una grande gioia, che sarà di tutto il popolo: oggi, nella città di Davide, è nato per voi un Salvatore, che è Cristo Signore. Questo per voi il segno: troverete un bambino avvolto in fasce, adagiato in una mangiatoia».\nE subito apparve con l’angelo una moltitudine dell’esercito celeste, che lodava Dio e diceva:\n«Gloria a Dio nel più alto dei cieli\ne sulla terra pace agli uomini, che egli ama».",
      "riferimento": "Lc 2,1-14"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-26",
+   "celebrazione": "SANTO STEFANO, PRIMO MARTIRE – FESTA",
+   "tipo": "Festa",
+   "colore": "rosso",
+   "riferimento": "Mt 10,17-22",
+   "vangelo": "In quel tempo, Gesù disse ai suoi apostoli: «Guardatevi dagli uomini, perché vi consegneranno ai tribunali e vi flagelleranno nelle loro sinagoghe; e sarete condotti davanti a governatori e re per causa mia, per dare testimonianza a loro e ai pagani. Ma, quando vi consegneranno, non preoccupatevi di come o di che cosa direte, perché vi sarà dato in quell'ora ciò che dovrete dire: infatti non siete voi a parlare, ma è lo Spirito del Padre vostro che parla in voi. Il fratello farà morire il fratello e il padre il figlio, e i figli si alzeranno ad accusare i genitori e li uccideranno. Sarete odiati da tutti a causa del mio nome. Ma chi avrà perseverato fino alla fine sarà salvato».",
+   "letture": [
+    {
+     "nome": "Prima lettura",
+     "fonte": "",
+     "testo": "Ecco, contemplo i cieli aperti.\nDagli Atti degli Apostoli\n;\n7,54-60\nIn quei giorni, Stefano, pieno di grazia e di potenza, faceva grandi prodigi e segni tra il popolo. Allora alcuni della sinagoga detta dei Liberti, dei Cirenei, degli Alessandrini e di quelli della Cilìcia e dell'Asia, si alzarono a discutere con Stefano, ma non riuscivano a resistere alla sapienza e allo Spirito con cui egli parlava. E così sollevarono il popolo, gli anziani e gli scribi, gli piombarono addosso, lo catturarono e lo condussero davanti al Sinedrio.\nTutti quelli che sedevano nel Sinedrio, [udendo le sue parole,] erano furibondi in cuor loro e digrignavano i denti contro Stefano. Ma egli, pieno di Spirito Santo, fissando il cielo, vide la gloria di Dio e Gesù che stava alla destra di Dio e disse: «Ecco, contemplo i cieli aperti e il Figlio dell'uomo che sta alla destra di Dio».\nAllora, gridando a gran voce, si turarono gli orecchi e si scagliarono tutti insieme contro di lui, lo trascinarono fuori della città e si misero a lapidarlo. E i testimoni deposero i loro mantelli ai piedi di un giovane, chiamato Saulo. E lapidavano Stefano, che pregava e diceva: «Signore Gesù, accogli il mio spirito». Poi piegò le ginocchia e gridò a gran voce: «Signore, non imputare loro questo peccato». Detto questo, morì."
+    },
+    {
+     "nome": "Salmo responsoriale",
+     "fonte": "Dal Sal 30 (31)",
+     "testo": "R.\nAlle tue mani, Signore, affido il mio spirito.\nSii per me una roccia di rifugio,\nun luogo fortificato che mi salva.\nPerché mia rupe e mia fortezza tu sei,\nper il tuo nome guidami e conducimi.\nR\nAlle tue mani affido il mio spirito;\ntu mi hai riscattato, Signore, Dio fedele.\nEsulterò e gioirò per la tua grazia,\nperché hai guardato alla mia miseria.\nR.\nLiberami dalla mano dei miei nemici\ne dai miei persecutori:\nsul tuo servo fa' splendere il tuo volto,\nsalvami per la tua misericordia.\nR."
+    },
+    {
+     "nome": "Canto al Vangelo",
+     "fonte": "",
+     "testo": "Alleluia, alleluia.\nBenedetto colui che viene nel nome del Signore;\nil Signore è Dio, egli ci illumina. (Sal 117 (118),26a.27a)\nAlleluia."
+    },
+    {
+     "nome": "Vangelo",
+     "fonte": "Dal Vangelo secondo Matteo",
+     "testo": "In quel tempo, Gesù disse ai suoi apostoli: «Guardatevi dagli uomini, perché vi consegneranno ai tribunali e vi flagelleranno nelle loro sinagoghe; e sarete condotti davanti a governatori e re per causa mia, per dare testimonianza a loro e ai pagani. Ma, quando vi consegneranno, non preoccupatevi di come o di che cosa direte, perché vi sarà dato in quell'ora ciò che dovrete dire: infatti non siete voi a parlare, ma è lo Spirito del Padre vostro che parla in voi. Il fratello farà morire il fratello e il padre il figlio, e i figli si alzeranno ad accusare i genitori e li uccideranno. Sarete odiati da tutti a causa del mio nome. Ma chi avrà perseverato fino alla fine sarà salvato».",
+     "riferimento": "Mt 10,17-22"
     }
    ]
   }
