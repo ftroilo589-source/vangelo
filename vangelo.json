@@ -1,37 +1,6 @@
 {
- "generato": "2026-12-21T02:58+01:00",
+ "generato": "2026-12-22T04:14+01:00",
  "giorni": [
-  {
-   "data": "2026-12-21",
-   "celebrazione": "Feria propria del 21 Dicembre",
-   "tipo": "Feria",
-   "colore": "viola",
-   "riferimento": "Lc 1,39-45",
-   "vangelo": "In quei giorni Maria si alzò e andò in fretta verso la regione montuosa, in una città di Giuda.\nEntrata nella casa di Zaccarìa, salutò Elisabetta. Appena Elisabetta ebbe udito il saluto di Maria, il bambino sussultò nel suo grembo.\nElisabetta fu colmata di Spirito Santo ed esclamò a gran voce: «Benedetta tu fra le donne e benedetto il frutto del tuo grembo! A che cosa devo che la madre del mio Signore venga da me? Ecco, appena il tuo saluto è giunto ai miei orecchi, il bambino ha sussultato di gioia nel mio grembo. E beata colei che ha creduto nell'adempimento di ciò che il Signore le ha detto».",
-   "letture": [
-    {
-     "nome": "Prima lettura",
-     "fonte": "Dal Cantico dei Cantici",
-     "testo": "Una voce! L'amato mio!\nEccolo, viene\nsaltando per i monti,\nbalzando per le colline.\nL'amato mio somiglia a una gazzella\no ad un cerbiatto.\nEccolo, egli sta\ndietro il nostro muro;\nguarda dalla finestra,\nspia dalle inferriate.\nOra l'amato mio prende a dirmi:\n«Àlzati, amica mia,\nmia bella, e vieni, presto!\nPerché, ecco, l'inverno è passato,\nè cessata la pioggia, se n'è andata;\ni fiori sono apparsi nei campi,\nil tempo del canto è tornato\ne la voce della tortora ancora si fa sentire\nnella nostra campagna.\nIl fico sta maturando i primi frutti\ne le viti in fiore spandono profumo.\nÀlzati, amica mia,\nmia bella, e vieni, presto!\nO mia colomba,\nche stai nelle fenditure della roccia,\nnei nascondigli dei dirupi,\nmostrami il tuo viso,\nfammi sentire la tua voce,\nperché la tua voce è soave,\nil tuo viso è incantevole»."
-    },
-    {
-     "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 32 (33)",
-     "testo": "R.\nEsultate, o giusti, nel Signore;\ncantate a lui un canto nuovo.\nOppure:\nR.\nCantiamo al Signore un canto nuovo.\nLodate il Signore con la cetra,\ncon l'arpa a dieci corde a lui cantate.\nCantate al Signore un canto nuovo,\ncon arte suonate la cetra e acclamate.\nR.\nIl disegno del Signore sussiste per sempre,\ni progetti del suo cuore per tutte le generazioni.\nBeata la nazione che ha il Signore come Dio,\nil popolo che egli ha scelto come sua eredità.\nR.\nL'anima nostra attende il Signore:\negli è nostro aiuto e nostro scudo.\nÈ in lui che gioisce il nostro cuore,\nnel suo santo nome noi confidiamo.\nR."
-    },
-    {
-     "nome": "Canto al Vangelo",
-     "fonte": "",
-     "testo": "Alleluia, alleluia.\nO Astro che sorgi,\nsplendore della luce eterna, sole di giustizia:\nvieni, illumina chi giace nelle tenebre\ne nell’ombra di morte.\nAlleluia."
-    },
-    {
-     "nome": "Vangelo",
-     "fonte": "Dal Vangelo secondo Luca",
-     "testo": "In quei giorni Maria si alzò e andò in fretta verso la regione montuosa, in una città di Giuda.\nEntrata nella casa di Zaccarìa, salutò Elisabetta. Appena Elisabetta ebbe udito il saluto di Maria, il bambino sussultò nel suo grembo.\nElisabetta fu colmata di Spirito Santo ed esclamò a gran voce: «Benedetta tu fra le donne e benedetto il frutto del tuo grembo! A che cosa devo che la madre del mio Signore venga da me? Ecco, appena il tuo saluto è giunto ai miei orecchi, il bambino ha sussultato di gioia nel mio grembo. E beata colei che ha creduto nell'adempimento di ciò che il Signore le ha detto».",
-     "riferimento": "Lc 1,39-45"
-    }
-   ]
-  },
   {
    "data": "2026-12-22",
    "celebrazione": "Feria propria del 22 Dicembre",
@@ -172,7 +141,7 @@
    "tipo": "Festa",
    "colore": "rosso",
    "riferimento": "Mt 10,17-22",
-   "vangelo": "In quel tempo, Gesù disse ai suoi apostoli: «Guardatevi dagli uomini, perché vi consegneranno ai tribunali e vi flagelleranno nelle loro sinagoghe; e sarete condotti davanti a governatori e re per causa mia, per dare testimonianza a loro e ai pagani. Ma, quando vi consegneranno, non preoccupatevi di come o di che cosa direte, perché vi sarà dato in quell'ora ciò che dovrete dire: infatti non siete voi a parlare, ma è lo Spirito del Padre vostro che parla in voi. Il fratello farà morire il fratello e il padre il figlio, e i figli si alzeranno ad accusare i genitori e li uccideranno. Sarete odiati da tutti a causa del mio nome. Ma chi avrà perseverato fino alla fine sarà salvato».",
+   "vangelo": "In quel tempo, Gesù disse ai suoi apostoli:\n«Guardatevi dagli uomini, perché vi consegneranno ai tribunali e vi flagelleranno nelle loro sinagoghe; e sarete condotti davanti a governatori e re per causa mia, per dare testimonianza a loro e ai pagani.\nMa, quando vi consegneranno, non preoccupatevi di come o di che cosa direte, perché vi sarà dato in quell'ora ciò che dovrete dire: infatti non siete voi a parlare, ma è lo Spirito del Padre vostro che parla in voi.\nIl fratello farà morire il fratello e il padre il figlio, e i figli si alzeranno ad accusare i genitori e li uccideranno. Sarete odiati da tutti a causa del mio nome. Ma chi avrà perseverato fino alla fine sarà salvato»",
    "letture": [
     {
      "nome": "Prima lettura",
@@ -192,7 +161,7 @@
     {
      "nome": "Vangelo",
      "fonte": "Dal Vangelo secondo Matteo",
-     "testo": "In quel tempo, Gesù disse ai suoi apostoli: «Guardatevi dagli uomini, perché vi consegneranno ai tribunali e vi flagelleranno nelle loro sinagoghe; e sarete condotti davanti a governatori e re per causa mia, per dare testimonianza a loro e ai pagani. Ma, quando vi consegneranno, non preoccupatevi di come o di che cosa direte, perché vi sarà dato in quell'ora ciò che dovrete dire: infatti non siete voi a parlare, ma è lo Spirito del Padre vostro che parla in voi. Il fratello farà morire il fratello e il padre il figlio, e i figli si alzeranno ad accusare i genitori e li uccideranno. Sarete odiati da tutti a causa del mio nome. Ma chi avrà perseverato fino alla fine sarà salvato».",
+     "testo": "In quel tempo, Gesù disse ai suoi apostoli:\n«Guardatevi dagli uomini, perché vi consegneranno ai tribunali e vi flagelleranno nelle loro sinagoghe; e sarete condotti davanti a governatori e re per causa mia, per dare testimonianza a loro e ai pagani.\nMa, quando vi consegneranno, non preoccupatevi di come o di che cosa direte, perché vi sarà dato in quell'ora ciò che dovrete dire: infatti non siete voi a parlare, ma è lo Spirito del Padre vostro che parla in voi.\nIl fratello farà morire il fratello e il padre il figlio, e i figli si alzeranno ad accusare i genitori e li uccideranno. Sarete odiati da tutti a causa del mio nome. Ma chi avrà perseverato fino alla fine sarà salvato»",
      "riferimento": "Mt 10,17-22"
     }
    ]
@@ -208,7 +177,7 @@
     {
      "nome": "Prima lettura",
      "fonte": "Dal libro della Gènesi",
-     "testo": ";\n21,1-3\nIn quei giorni, fu rivolta ad Abram, in visione, questa parola del Signore: «Non temere, Abram. Io sono il tuo scudo; la tua ricompensa sarà molto grande».\nRispose Abram: «Signore Dio, che cosa mi darai? Io me ne vado senza figli e l'erede della mia casa è Elièzer di Damasco». Soggiunse Abram: «Ecco, a me non hai dato discendenza e un mio domestico sarà mio erede». Ed ecco, gli fu rivolta questa parola dal Signore: «Non sarà costui il tuo erede, ma uno nato da te sarà il tuo erede». Poi lo condusse fuori e gli disse: «Guarda in cielo e conta le stelle, se riesci a contarle» e soggiunse: «Tale sarà la tua discendenza».\nEgli credette al Signore, che glielo accreditò come giustizia.\nIl Signore visitò Sara, come aveva detto, e fece a Sara come aveva promesso. Sara concepì e partorì ad Abramo un figlio nella vecchiaia, nel tempo che Dio aveva fissato. Abramo chiamò Isacco il figlio che gli era nato, che Sara gli aveva partorito."
+     "testo": ";\n21,1-3\nIn quei giorni, fu rivolta ad Abram, in visione, questa parola del Signore: «Non temere, Abram. Io sono il tuo scudo; la tua ricompensa sarà molto grande». Rispose Abram: «Signore Dio, che cosa mi darai? Io me ne vado senza figli e l'erede della mia casa è Elièzer di Damasco». Soggiunse Abram: «Ecco, a me non hai dato discendenza e un mio domestico sarà mio erede». Ed ecco, gli fu rivolta questa parola dal Signore: «Non sarà costui il tuo erede, ma uno nato da te sarà il tuo erede». Poi lo condusse fuori e gli disse: «Guarda in cielo e conta le stelle, se riesci a contarle» e soggiunse: «Tale sarà la tua discendenza».\nEgli credette al Signore, che glielo accreditò come giustizia.\nIl Signore visitò Sara, come aveva detto, e fece a Sara come aveva promesso. Sara concepì e partorì ad Abramo un figlio nella vecchiaia, nel tempo che Dio aveva fissato. Abramo chiamò Isacco il figlio che gli era nato, che Sara gli aveva partorito."
     },
     {
      "nome": "Salmo responsoriale",
@@ -383,7 +352,7 @@
     {
      "nome": "Canto al Vangelo",
      "fonte": "",
-     "testo": "Alleluia, alleluia.\nMolte volte e in diversi modi nei tempi antichi\nDio ha parlato ai padri per mezzo dei profeti;\nultimamente, in questi giorni,\nha parlato a noi per mezzo del Figlio. (\nAlleluia."
+     "testo": "Alleluia, alleluia.\nMolte volte e in diversi modi nei tempi antichi\nDio ha parlato ai padri per mezzo dei profeti,\nultimamente, in questi giorni,\nha parlato a noi per mezzo del Figlio. (\nAlleluia."
     },
     {
      "nome": "Vangelo",
@@ -457,6 +426,37 @@
      "fonte": "Dal Vangelo secondo Giovanni",
      "testo": "In principio era il Verbo,\ne il Verbo era presso Dio\ne il Verbo era Dio.\nEgli era, in principio, presso Dio:\ntutto è stato fatto per mezzo di lui\ne senza di lui nulla è stato fatto di ciò che esiste.\nIn lui era la vita\ne la vita era la luce degli uomini;\nla luce splende nelle tenebre\ne le tenebre non l'hanno vinta.\nVenne un uomo mandato da Dio:\nil suo nome era Giovanni.\nEgli venne come testimone\nper dare testimonianza alla luce,\nperché tutti credessero per mezzo di lui.\nNon era lui la luce,\nma doveva dare testimonianza alla luce.\nVeniva nel mondo la luce vera,\nquella che illumina ogni uomo.\nEra nel mondo\ne il mondo è stato fatto per mezzo di lui;\neppure il mondo non lo ha riconosciuto.\nVenne fra i suoi,\ne i suoi non lo hanno accolto.\nA quanti però lo hanno accolto\nha dato potere di diventare figli di Dio:\na quelli che credono nel suo nome,\ni quali, non da sangue\nné da volere di carne\nné da volere di uomo,\nma da Dio sono stati generati.\nE il Verbo si fece carne\ne venne ad abitare in mezzo a noi;\ne noi abbiamo contemplato la sua gloria,\ngloria come del Figlio unigenito\nche viene dal Padre,\npieno di grazia e di verità.\nGiovanni gli dà testimonianza e proclama:\n«Era di lui che io dissi:\nColui che viene dopo di me\nè avanti a me,\nperché era prima di me».\nDalla sua pienezza\nnoi tutti abbiamo ricevuto:\ngrazia su grazia.\nPerché la Legge fu data per mezzo di Mosè,\nla grazia e la verità vennero per mezzo di Gesù Cristo.\nDio, nessuno lo ha mai visto:\nil Figlio unigenito, che è Dio\ned è nel seno del Padre,\nè lui che lo ha rivelato.",
      "riferimento": "Gv 1,1-18"
+    }
+   ]
+  },
+  {
+   "data": "2027-01-04",
+   "celebrazione": "FERIA PROPRIA DEL 4 GENNAIO",
+   "tipo": "Feria",
+   "colore": "bianco",
+   "riferimento": "Gv 1,35-42",
+   "vangelo": "In quel tempo, Giovanni stava con due dei suoi discepoli e, fissando lo sguardo su Gesù che passava, disse: «Ecco l'agnello di Dio!». E i suoi due discepoli, sentendolo parlare così, seguirono Gesù.\nGesù allora si voltò e, osservando che essi lo seguivano, disse loro: «Che cosa cercate?». Gli risposero: «Rabbì - che tradotto, significa maestro - dove dimori?». Disse loro: «Venite e vedrete». Andarono dunque e videro dove egli dimorava e quel giorno rimasero con lui; erano circa le quattro del pomeriggio.\nUno dei due che avevano udito le parole di Giovanni e lo avevano seguito, era Andrea, fratello di Simon Pietro. Egli incontrò per primo suo fratello Simone e gli disse: «Abbiamo trovato il Messia» - che si traduce Cristo - e lo condusse da Gesù. Fissando lo sguardo su di lui, Gesù disse: «Tu sei Simone, il figlio di Giovanni; sarai chiamato Cefa» - che significa Pietro.",
+   "letture": [
+    {
+     "nome": "Prima lettura",
+     "fonte": "Dalla prima lettera di san Giovanni apostolo",
+     "testo": "1Gv 3,7-10\nFiglioli, nessuno v'inganni. Chi pratica la giustizia è giusto com'egli [Gesù] è giusto. Chi commette il peccato viene dal diavolo, perché da principio il diavolo è peccatore. Per questo si manifestò il Figlio di Dio: per distruggere le opere del diavolo.\nChiunque è stato generato da Dio non commette peccato, perché un germe divino rimane in lui, e non può peccare perché è stato generato da Dio. In questo si distinguono i figli di Dio dai figli del diavolo: chi non pratica la giustizia non è da Dio, e neppure lo è chi non ama il suo fratello."
+    },
+    {
+     "nome": "Salmo responsoriale",
+     "fonte": "Dal Sal 97 (98)",
+     "testo": "R.\nTutta la terra ha veduto la salvezza del Signore.\nOppure:\nR.\nGloria nei cieli e gioia sulla terra.\nCantate al Signore un canto nuovo,\nperché ha compiuto meraviglie.\nGli ha dato vittoria la sua destra\ne il suo braccio santo.\nR.\nRisuoni il mare e quanto racchiude,\nil mondo e i suoi abitanti.\nI fiumi battano le mani,\nesultino insieme le montagne.\nR.\nDavanti al Signore che viene a giudicare la terra:\ngiudicherà il mondo con giustizia\ne i popoli con rettitudine.\nR."
+    },
+    {
+     "nome": "Canto al Vangelo",
+     "fonte": "",
+     "testo": "Alleluia, alleluia.\nDio, che molte volte e in diversi modi nei tempi antichi\naveva parlato ai padri per mezzo dei profeti,\nultimamente, in questi giorni,\nha parlato a noi per mezzo del Figlio. (\nAlleluia."
+    },
+    {
+     "nome": "Vangelo",
+     "fonte": "Dal Vangelo secondo Giovanni",
+     "testo": "In quel tempo, Giovanni stava con due dei suoi discepoli e, fissando lo sguardo su Gesù che passava, disse: «Ecco l'agnello di Dio!». E i suoi due discepoli, sentendolo parlare così, seguirono Gesù.\nGesù allora si voltò e, osservando che essi lo seguivano, disse loro: «Che cosa cercate?». Gli risposero: «Rabbì - che tradotto, significa maestro - dove dimori?». Disse loro: «Venite e vedrete». Andarono dunque e videro dove egli dimorava e quel giorno rimasero con lui; erano circa le quattro del pomeriggio.\nUno dei due che avevano udito le parole di Giovanni e lo avevano seguito, era Andrea, fratello di Simon Pietro. Egli incontrò per primo suo fratello Simone e gli disse: «Abbiamo trovato il Messia» - che si traduce Cristo - e lo condusse da Gesù. Fissando lo sguardo su di lui, Gesù disse: «Tu sei Simone, il figlio di Giovanni; sarai chiamato Cefa» - che significa Pietro.",
+     "riferimento": "Gv 1,35-42"
     }
    ]
   }
