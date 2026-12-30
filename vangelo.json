@@ -1,5 +1,6 @@
 {
- "generato": "2026-12-30T04:27+01:00",
+ "schema": 2,
+ "generato": "2026-12-30T21:44+01:00",
  "giorni": [
   {
    "data": "2026-12-30",
@@ -12,12 +13,13 @@
     {
      "nome": "Prima lettura",
      "fonte": "Dalla prima lettera di san Giovanni apostolo",
-     "testo": "1Gv 2,12-17\nScrivo a voi, figlioli,\nperché vi sono stati perdonati i peccati in virtù del suo nome.\nScrivo a voi, padri,\nperché avete conosciuto colui che è da principio.\nScrivo a voi, giovani,\nperché avete vinto il Maligno.\nHo scritto a voi, figlioli,\nperché avete conosciuto il Padre.\nHo scritto a voi, padri,\nperché avete conosciuto colui che è da principio.\nHo scritto a voi, giovani,\nperché siete forti\ne la parola di Dio rimane in voi\ne avete vinto il Maligno.\nNon amate il mondo, né le cose del mondo! Se uno ama il mondo, l'amore del Padre non è in lui; perché tutto quello che è nel mondo - la concupiscenza della carne, la concupiscenza degli occhi e la superbia della vita - non viene dal Padre, ma viene dal mondo. E il mondo passa con la sua concupiscenza; ma chi fa la volontà di Dio rimane in eterno!"
+     "testo": "Scrivo a voi, figlioli,\nperché vi sono stati perdonati i peccati in virtù del suo nome.\nScrivo a voi, padri,\nperché avete conosciuto colui che è da principio.\nScrivo a voi, giovani,\nperché avete vinto il Maligno.\nHo scritto a voi, figlioli,\nperché avete conosciuto il Padre.\nHo scritto a voi, padri,\nperché avete conosciuto colui che è da principio.\nHo scritto a voi, giovani,\nperché siete forti\ne la parola di Dio rimane in voi\ne avete vinto il Maligno.\nNon amate il mondo, né le cose del mondo! Se uno ama il mondo, l'amore del Padre non è in lui; perché tutto quello che è nel mondo - la concupiscenza della carne, la concupiscenza degli occhi e la superbia della vita - non viene dal Padre, ma viene dal mondo. E il mondo passa con la sua concupiscenza; ma chi fa la volontà di Dio rimane in eterno!",
+     "riferimento": "1Gv 2,12-17"
     },
     {
      "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 95 (96)",
-     "testo": "R.\nGloria nei cieli e gioia sulla terra.\nOppure:\nR.\nLode, a te, Signore, re di eterna gloria.\nDate al Signore, o famiglie dei popoli,\ndate al Signore gloria e potenza,\ndate al Signore la gloria del suo nome.\nR.\nPortate offerte ed entrate nei suoi atri,\nprostratevi al Signore nel suo atrio santo.\nTremi davanti a lui tutta la terra.\nR.\nDite tra le genti: «Il Signore regna!».\nÈ stabile il mondo, non potrà vacillare!\nEgli giudica i popoli con rettitudine.\nR."
+     "fonte": "",
+     "testo": "Dal Sal 95 (96)\nR.\nGloria nei cieli e gioia sulla terra."
     },
     {
      "nome": "Canto al Vangelo",
@@ -43,17 +45,19 @@
     {
      "nome": "Prima lettura",
      "fonte": "Dalla prima lettera di san Giovanni apostolo",
-     "testo": "1Gv 2,18-21\nFiglioli, è giunta l'ultima ora. Come avete sentito dire che l'anticristo deve venire, di fatto molti anticristi sono già venuti. Da questo conosciamo che è l'ultima ora.\nSono usciti da noi, ma non erano dei nostri; se fossero stati dei nostri, sarebbero rimasti con noi; sono usciti perché fosse manifesto che non tutti sono dei nostri.\nOra voi avete ricevuto l'unzione dal Santo, e tutti avete la conoscenza. Non vi ho scritto perché non conoscete la verità, ma perché la conoscete e perché nessuna menzogna viene dalla verità."
+     "testo": "Figlioli, è giunta l'ultima ora. Come avete sentito dire che l'anticristo deve venire, di fatto molti anticristi sono già venuti. Da questo conosciamo che è l'ultima ora.\nSono usciti da noi, ma non erano dei nostri; se fossero stati dei nostri, sarebbero rimasti con noi; sono usciti perché fosse manifesto che non tutti sono dei nostri.\nOra voi avete ricevuto l'unzione dal Santo, e tutti avete la conoscenza. Non vi ho scritto perché non conoscete la verità, ma perché la conoscete e perché nessuna menzogna viene dalla verità.",
+     "riferimento": "1Gv 2,18-21"
     },
     {
      "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 95 (96)",
-     "testo": "R.\nGloria nei cieli e gioia sulla terra.\nOppure:\nR.\nTutti i confini della terra\nhanno visto la salvezza del nostro Dio.\nCantate al Signore un canto nuovo,\ncantate al Signore, uomini di tutta la terra.\nCantate al Signore, benedite il suo nome,\nannunciate di giorno in giorno la sua salvezza.\nR.\nGioiscano i cieli, esulti la terra,\nrisuoni il mare e quanto racchiude;\nsia in festa la campagna e quanto contiene,\nacclamino tutti gli alberi della foresta.\nR\nDavanti al Signore che viene:\nsì, egli viene a giudicare la terra;\ngiudicherà il mondo con giustizia\ne nella sua fedeltà i popoli.\nR."
+     "fonte": "",
+     "testo": "Dal Sal 95 (96)\nR.\nGloria nei cieli e gioia sulla terra."
     },
     {
      "nome": "Canto al Vangelo",
      "fonte": "",
-     "testo": "Alleluia, alleluia.\nIl Verbo si fece carne\ne venne ad abitare in mezzo a noi.\nA quanti lo hanno accolto\nha dato il potere di diventare figli di Dio. (\nAlleluia."
+     "testo": "Alleluia, alleluia.\nIl Verbo si fece carne\ne venne ad abitare in mezzo a noi.\nA quanti lo hanno accolto\nha dato il potere di diventare figli di Dio. (\nAlleluia.",
+     "riferimento": "Gv 1,14a.12a"
     },
     {
      "nome": "Vangelo",
@@ -74,22 +78,25 @@
     {
      "nome": "Prima lettura",
      "fonte": "Dal libro dei Numeri",
-     "testo": "Il Signore parlò a Mosè e disse: «Parla ad Aronne e ai suoi figli dicendo: \"Così benedirete gli Israeliti: direte loro:\nTi benedica il Signore\ne ti custodisca.\nIl Signore faccia risplendere per te il suo volto\ne ti faccia grazia.\nIl Signore rivolga a te il suo volto\ne ti conceda pace\".\nCosì porranno il mio nome sugli Israeliti e io li benedirò»."
+     "testo": "Il Signore parlò a Mosè e disse: «Parla ad Aronne e ai suoi figli dicendo: \"Così benedirete gli Israeliti: direte loro:\nTi benedica il Signore\ne ti custodisca.\nIl Signore faccia risplendere per te il suo volto\ne ti faccia grazia.\nIl Signore rivolga a te il suo volto\ne ti conceda pace\".\nCosì porranno il mio nome sugli Israeliti e io li benedirò».",
+     "riferimento": "Nm 6,22-27"
     },
     {
      "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 66 (67)",
-     "testo": "R.\nDio abbia pietà di noi e ci benedica.\nDio abbia pietà di noi e ci benedica,\nsu di noi faccia splendere il suo volto;\nperché si conosca sulla terra la tua via,\nla tua salvezza fra tutte le genti.\nR.\nGioiscano le nazioni e si rallegrino,\nperché tu giudichi i popoli con rettitudine,\ngoverni le nazioni sulla terra.\nR.\nTi lodino i popoli, o Dio,\nti lodino i popoli tutti.\nCi benedica Dio e lo temano\ntutti i confini della terra.\nR."
+     "fonte": "",
+     "testo": "Dal Sal 66 (67)\nR.\nDio abbia pietà di noi e ci benedica.\nDio abbia pietà di noi e ci benedica,\nsu di noi faccia splendere il suo volto;\nperché si conosca sulla terra la tua via,\nla tua salvezza fra tutte le genti.\nR.\nGioiscano le nazioni e si rallegrino,\nperché tu giudichi i popoli con rettitudine,\ngoverni le nazioni sulla terra.\nR.\nTi lodino i popoli, o Dio,\nti lodino i popoli tutti.\nCi benedica Dio e lo temano\ntutti i confini della terra.\nR."
     },
     {
      "nome": "Seconda lettura",
      "fonte": "Dalla lettera di san Paolo apostolo ai Gàlati",
-     "testo": "Fratelli, quando venne la pienezza del tempo, Dio mandò il suo Figlio, nato da donna, nato sotto la Legge, per riscattare quelli che erano sotto la Legge, perché ricevessimo l'adozione a figli.\nE che voi siete figli lo prova il fatto che Dio mandò nei nostri cuori lo Spirito del suo Figlio, il quale grida: «Abbà! Padre!».\nQuindi non sei più schiavo, ma figlio e, se figlio, sei anche erede per grazia di Dio."
+     "testo": "Fratelli, quando venne la pienezza del tempo, Dio mandò il suo Figlio, nato da donna, nato sotto la Legge, per riscattare quelli che erano sotto la Legge, perché ricevessimo l'adozione a figli.\nE che voi siete figli lo prova il fatto che Dio mandò nei nostri cuori lo Spirito del suo Figlio, il quale grida: «Abbà! Padre!».\nQuindi non sei più schiavo, ma figlio e, se figlio, sei anche erede per grazia di Dio.",
+     "riferimento": "Gal 4,4-7"
     },
     {
      "nome": "Canto al Vangelo",
      "fonte": "",
-     "testo": "Alleluia, alleluia.\nMolte volte e in diversi modi nei tempi antichi\nDio ha parlato ai padri per mezzo dei profeti,\nultimamente, in questi giorni,\nha parlato a noi per mezzo del Figlio. (\nAlleluia."
+     "testo": "Alleluia, alleluia.\nMolte volte e in diversi modi nei tempi antichi\nDio ha parlato ai padri per mezzo dei profeti,\nultimamente, in questi giorni,\nha parlato a noi per mezzo del Figlio. (\nAlleluia.",
+     "riferimento": "Eb 1,1-2"
     },
     {
      "nome": "Vangelo",
@@ -110,17 +117,19 @@
     {
      "nome": "Prima lettura",
      "fonte": "Dalla prima lettera di san Giovanni apostolo",
-     "testo": "1Gv 2,22-28\nFiglioli, chi è il bugiardo se non colui che nega che Gesù è il Cristo? L'anticristo è colui che nega il Padre e il Figlio. Chiunque nega il Figlio, non possiede nemmeno il Padre; chi professa la sua fede nel Figlio possiede anche il Padre.\nQuanto a voi, quello che avete udito da principio rimanga in voi. Se rimane in voi quello che avete udito da principio, anche voi rimarrete nel Figlio e nel Padre. E questa è la promessa che egli ci ha fatto: la vita eterna.\nQuesto vi ho scritto riguardo a coloro che cercano di ingannarvi. E quanto a voi, l'unzione che avete ricevuto da lui rimane in voi e non avete bisogno che qualcuno vi istruisca. Ma, come la sua unzione vi insegna ogni cosa ed è veritiera e non mentisce, così voi rimanete in lui come essa vi ha istruito.\nE ora, figlioli, rimanete in lui, perché possiamo avere fiducia quando egli si manifesterà e non veniamo da lui svergognati alla sua venuta."
+     "testo": "Figlioli, chi è il bugiardo se non colui che nega che Gesù è il Cristo? L'anticristo è colui che nega il Padre e il Figlio. Chiunque nega il Figlio, non possiede nemmeno il Padre; chi professa la sua fede nel Figlio possiede anche il Padre.\nQuanto a voi, quello che avete udito da principio rimanga in voi. Se rimane in voi quello che avete udito da principio, anche voi rimarrete nel Figlio e nel Padre. E questa è la promessa che egli ci ha fatto: la vita eterna.\nQuesto vi ho scritto riguardo a coloro che cercano di ingannarvi. E quanto a voi, l'unzione che avete ricevuto da lui rimane in voi e non avete bisogno che qualcuno vi istruisca. Ma, come la sua unzione vi insegna ogni cosa ed è veritiera e non mentisce, così voi rimanete in lui come essa vi ha istruito.\nE ora, figlioli, rimanete in lui, perché possiamo avere fiducia quando egli si manifesterà e non veniamo da lui svergognati alla sua venuta.",
+     "riferimento": "1Gv 2,22-28"
     },
     {
      "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 97 (98)",
-     "testo": "R.\nTutta la terra ha veduto la salvezza del Signore.\nCantate al Signore un canto nuovo,\nperché ha compiuto meraviglie.\nGli ha dato vittoria la sua destra\ne il suo braccio santo.\nR.\nIl Signore ha fatto conoscere la sua salvezza,\nagli occhi delle genti ha rivelato la sua giustizia.\nEgli si è ricordato del suo amore,\ndella sua fedeltà alla casa d'Israele.\nR.\nTutti i confini della terra hanno veduto\nla vittoria del nostro Dio.\nAcclami il Signore tutta la terra,\ngridate, esultate, cantate inni!\nR."
+     "fonte": "",
+     "testo": "Dal Sal 97 (98)\nR.\nTutta la terra ha veduto la salvezza del Signore.\nCantate al Signore un canto nuovo,\nperché ha compiuto meraviglie.\nGli ha dato vittoria la sua destra\ne il suo braccio santo.\nR.\nIl Signore ha fatto conoscere la sua salvezza,\nagli occhi delle genti ha rivelato la sua giustizia.\nEgli si è ricordato del suo amore,\ndella sua fedeltà alla casa d'Israele.\nR.\nTutti i confini della terra hanno veduto\nla vittoria del nostro Dio.\nAcclami il Signore tutta la terra,\ngridate, esultate, cantate inni!\nR."
     },
     {
      "nome": "Canto al Vangelo",
      "fonte": "",
-     "testo": "Alleluia, alleluia.\nDio, che molte volte e in diversi modi nei tempi antichi\naveva parlato ai padri per mezzo dei profeti,\nultimamente, in questi giorni,\nha parlato a noi per mezzo del Figlio. (\nAlleluia."
+     "testo": "Alleluia, alleluia.\nDio, che molte volte e in diversi modi nei tempi antichi\naveva parlato ai padri per mezzo dei profeti,\nultimamente, in questi giorni,\nha parlato a noi per mezzo del Figlio. (\nAlleluia.",
+     "riferimento": "Eb 1,1-2"
     },
     {
      "nome": "Vangelo",
@@ -141,22 +150,25 @@
     {
      "nome": "Prima lettura",
      "fonte": "Dal libro del Siràcide",
-     "testo": "12-16\n(NV) [gr. 24,1-2.8-12]\nLa sapienza fa il proprio elogio,\nin Dio trova il proprio vanto,\nin mezzo al suo popolo proclama la sua gloria.\nNell'assemblea dell'Altissimo apre la bocca,\ndinanzi alle sue schiere proclama la sua gloria,\nin mezzo al suo popolo viene esaltata,\nnella santa assemblea viene ammirata,\nnella moltitudine degli eletti trova la sua lode\ne tra i benedetti è benedetta, mentre dice:\n«Allora il creatore dell'universo mi diede un ordine,\ncolui che mi ha creato mi fece piantare la tenda\ne mi disse: \"Fissa la tenda in Giacobbe\ne prendi eredità in Israele,\naffonda le tue radici tra i miei eletti\" .\nPrima dei secoli, fin dal principio, egli mi ha creata,\nper tutta l'eternità non verrò meno.\nNella tenda santa davanti a lui ho officiato\ne così mi sono stabilita in Sion.\nNella città che egli ama mi ha fatto abitare\ne in Gerusalemme è il mio potere.\nHo posto le radici in mezzo a un popolo glorioso,\nnella porzione del Signore è la mia eredità,\nnell'assemblea dei santi ho preso dimora»."
+     "testo": "12-16\n(NV) [gr. 24,1-2.8-12]\nLa sapienza fa il proprio elogio,\nin Dio trova il proprio vanto,\nin mezzo al suo popolo proclama la sua gloria.\nNell'assemblea dell'Altissimo apre la bocca,\ndinanzi alle sue schiere proclama la sua gloria,\nin mezzo al suo popolo viene esaltata,\nnella santa assemblea viene ammirata,\nnella moltitudine degli eletti trova la sua lode\ne tra i benedetti è benedetta, mentre dice:\n«Allora il creatore dell'universo mi diede un ordine,\ncolui che mi ha creato mi fece piantare la tenda\ne mi disse: \"Fissa la tenda in Giacobbe\ne prendi eredità in Israele,\naffonda le tue radici tra i miei eletti\" .\nPrima dei secoli, fin dal principio, egli mi ha creata,\nper tutta l'eternità non verrò meno.\nNella tenda santa davanti a lui ho officiato\ne così mi sono stabilita in Sion.\nNella città che egli ama mi ha fatto abitare\ne in Gerusalemme è il mio potere.\nHo posto le radici in mezzo a un popolo glorioso,\nnella porzione del Signore è la mia eredità,\nnell'assemblea dei santi ho preso dimora».",
+     "riferimento": "Sir 24,1-4"
     },
     {
      "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 147",
-     "testo": "R.\nIl Verbo si è fatto carne e ha posto la sua dimora in mezzo a noi.\nCelebra il Signore, Gerusalemme,\nloda il tuo Dio, Sion,\nperché ha rinforzato le sbarre delle tue porte,\nin mezzo a te ha benedetto i tuoi figli.\nR.\nEgli mette pace nei tuoi confini\ne ti sazia con fiore di frumento.\nManda sulla terra il suo messaggio:\nla sua parola corre veloce.\nR.\nAnnuncia a Giacobbe la sua parola,\ni suoi decreti e i suoi giudizi a Israele.\nCosì non ha fatto con nessun'altra nazione,\nnon ha fatto conoscere loro i suoi giudizi.\nR."
+     "fonte": "",
+     "testo": "Dal Sal 147\nR.\nIl Verbo si è fatto carne e ha posto la sua dimora in mezzo a noi.\nCelebra il Signore, Gerusalemme,\nloda il tuo Dio, Sion,\nperché ha rinforzato le sbarre delle tue porte,\nin mezzo a te ha benedetto i tuoi figli.\nR.\nEgli mette pace nei tuoi confini\ne ti sazia con fiore di frumento.\nManda sulla terra il suo messaggio:\nla sua parola corre veloce.\nR.\nAnnuncia a Giacobbe la sua parola,\ni suoi decreti e i suoi giudizi a Israele.\nCosì non ha fatto con nessun'altra nazione,\nnon ha fatto conoscere loro i suoi giudizi.\nR."
     },
     {
      "nome": "Seconda lettura",
      "fonte": "Dalla lettera di san Paolo apostolo agli Efesini",
-     "testo": "15-18\nBenedetto Dio, Padre del Signore nostro Gesù Cristo, che ci ha benedetti con ogni benedizione spirituale nei cieli in Cristo.\nIn lui ci ha scelti prima della creazione del mondo\nper essere santi e immacolati di fronte a lui nella carità,\npredestinandoci a essere per lui figli adottivi\nmediante Gesù Cristo,\nsecondo il disegno d'amore della sua volontà,\na lode dello splendore della sua grazia,\ndi cui ci ha gratificati nel Figlio amato.\nPerciò anch'io [Paolo], avendo avuto notizia della vostra fede nel Signore Gesù e dell'amore che avete verso tutti i santi, continuamente rendo grazie per voi ricordandovi nelle mie preghiere, affinché il Dio del Signore nostro Gesù Cristo, il Padre della gloria, vi dia uno spirito di sapienza e di rivelazione per una profonda conoscenza di lui; illumini gli occhi del vostro cuore per farvi comprendere a quale speranza vi ha chiamati, quale tesoro di gloria racchiude la sua eredità fra i santi."
+     "testo": "15-18\nBenedetto Dio, Padre del Signore nostro Gesù Cristo, che ci ha benedetti con ogni benedizione spirituale nei cieli in Cristo.\nIn lui ci ha scelti prima della creazione del mondo\nper essere santi e immacolati di fronte a lui nella carità,\npredestinandoci a essere per lui figli adottivi\nmediante Gesù Cristo,\nsecondo il disegno d'amore della sua volontà,\na lode dello splendore della sua grazia,\ndi cui ci ha gratificati nel Figlio amato.\nPerciò anch'io [Paolo], avendo avuto notizia della vostra fede nel Signore Gesù e dell'amore che avete verso tutti i santi, continuamente rendo grazie per voi ricordandovi nelle mie preghiere, affinché il Dio del Signore nostro Gesù Cristo, il Padre della gloria, vi dia uno spirito di sapienza e di rivelazione per una profonda conoscenza di lui; illumini gli occhi del vostro cuore per farvi comprendere a quale speranza vi ha chiamati, quale tesoro di gloria racchiude la sua eredità fra i santi.",
+     "riferimento": "Ef 1,3-6"
     },
     {
      "nome": "Canto al Vangelo",
      "fonte": "",
-     "testo": "Alleluia, alleluia.\nGloria a te, o Cristo, annunciato a tutte le genti;\ngloria a te, o Cristo, creduto nel mondo. (Cf.\n1Tm 3,16\nAlleluia."
+     "testo": "Alleluia, alleluia.\nGloria a te, o Cristo, annunciato a tutte le genti;\ngloria a te, o Cristo, creduto nel mondo. (Cf.\nAlleluia.",
+     "riferimento": "1Tm 3,16"
     },
     {
      "nome": "Vangelo",
@@ -177,17 +189,19 @@
     {
      "nome": "Prima lettura",
      "fonte": "Dalla prima lettera di san Giovanni apostolo",
-     "testo": "1Gv 3,7-10\nFiglioli, nessuno v'inganni. Chi pratica la giustizia è giusto com'egli [Gesù] è giusto. Chi commette il peccato viene dal diavolo, perché da principio il diavolo è peccatore. Per questo si manifestò il Figlio di Dio: per distruggere le opere del diavolo.\nChiunque è stato generato da Dio non commette peccato, perché un germe divino rimane in lui, e non può peccare perché è stato generato da Dio. In questo si distinguono i figli di Dio dai figli del diavolo: chi non pratica la giustizia non è da Dio, e neppure lo è chi non ama il suo fratello."
+     "testo": "Figlioli, nessuno v'inganni. Chi pratica la giustizia è giusto com'egli [Gesù] è giusto. Chi commette il peccato viene dal diavolo, perché da principio il diavolo è peccatore. Per questo si manifestò il Figlio di Dio: per distruggere le opere del diavolo.\nChiunque è stato generato da Dio non commette peccato, perché un germe divino rimane in lui, e non può peccare perché è stato generato da Dio. In questo si distinguono i figli di Dio dai figli del diavolo: chi non pratica la giustizia non è da Dio, e neppure lo è chi non ama il suo fratello.",
+     "riferimento": "1Gv 3,7-10"
     },
     {
      "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 97 (98)",
-     "testo": "R.\nTutta la terra ha veduto la salvezza del Signore.\nOppure:\nR.\nGloria nei cieli e gioia sulla terra.\nCantate al Signore un canto nuovo,\nperché ha compiuto meraviglie.\nGli ha dato vittoria la sua destra\ne il suo braccio santo.\nR.\nRisuoni il mare e quanto racchiude,\nil mondo e i suoi abitanti.\nI fiumi battano le mani,\nesultino insieme le montagne.\nR.\nDavanti al Signore che viene a giudicare la terra:\ngiudicherà il mondo con giustizia\ne i popoli con rettitudine.\nR."
+     "fonte": "",
+     "testo": "Dal Sal 97 (98)\nR.\nTutta la terra ha veduto la salvezza del Signore."
     },
     {
      "nome": "Canto al Vangelo",
      "fonte": "",
-     "testo": "Alleluia, alleluia.\nDio, che molte volte e in diversi modi nei tempi antichi\naveva parlato ai padri per mezzo dei profeti,\nultimamente, in questi giorni,\nha parlato a noi per mezzo del Figlio. (\nAlleluia."
+     "testo": "Alleluia, alleluia.\nDio, che molte volte e in diversi modi nei tempi antichi\naveva parlato ai padri per mezzo dei profeti,\nultimamente, in questi giorni,\nha parlato a noi per mezzo del Figlio. (\nAlleluia.",
+     "riferimento": "Eb 1,1-2"
     },
     {
      "nome": "Vangelo",
@@ -208,28 +222,104 @@
     {
      "nome": "Prima lettura",
      "fonte": "Dal libro del profeta Isaìa",
-     "testo": "Àlzati, rivestiti di luce, perché viene la tua luce,\nla gloria del Signore brilla sopra di te.\nPoiché, ecco, la tenebra ricopre la terra,\nnebbia fitta avvolge i popoli;\nma su di te risplende il Signore,\nla sua gloria appare su di te.\nCammineranno le genti alla tua luce,\ni re allo splendore del tuo sorgere.\nAlza gli occhi intorno e guarda:\ntutti costoro si sono radunati, vengono a te.\nI tuoi figli vengono da lontano,\nle tue figlie sono portate in braccio.\nAllora guarderai e sarai raggiante,\npalpiterà e si dilaterà il tuo cuore,\nperché l'abbondanza del mare si riverserà su di te,\nverrà a te la ricchezza delle genti.\nUno stuolo di cammelli ti invaderà,\ndromedari di Màdian e di Efa,\ntutti verranno da Saba, portando oro e incenso\ne proclamando le glorie del Signore."
+     "testo": "Àlzati, rivestiti di luce, perché viene la tua luce,\nla gloria del Signore brilla sopra di te.\nPoiché, ecco, la tenebra ricopre la terra,\nnebbia fitta avvolge i popoli;\nma su di te risplende il Signore,\nla sua gloria appare su di te.\nCammineranno le genti alla tua luce,\ni re allo splendore del tuo sorgere.\nAlza gli occhi intorno e guarda:\ntutti costoro si sono radunati, vengono a te.\nI tuoi figli vengono da lontano,\nle tue figlie sono portate in braccio.\nAllora guarderai e sarai raggiante,\npalpiterà e si dilaterà il tuo cuore,\nperché l'abbondanza del mare si riverserà su di te,\nverrà a te la ricchezza delle genti.\nUno stuolo di cammelli ti invaderà,\ndromedari di Màdian e di Efa,\ntutti verranno da Saba, portando oro e incenso\ne proclamando le glorie del Signore.",
+     "riferimento": "Is 60,1-6"
     },
     {
      "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 71 (72)",
-     "testo": "R.\nTi adoreranno, Signore, tutti i popoli della terra.\nO Dio, affida al re il tuo diritto,\nal figlio di re la tua giustizia;\negli giudichi il tuo popolo secondo giustizia\ne i tuoi poveri secondo il diritto.\nR.\nNei suoi giorni fiorisca il giusto\ne abbondi la pace,\nfinché non si spenga la luna.\nE dòmini da mare a mare,\ndal fiume sino ai confini della terra.\nR.\nI re di Tarsis e delle isole portino tributi,\ni re di Saba e di Seba offrano doni.\nTutti i re si prostrino a lui,\nlo servano tutte le genti.\nR.\nPerché egli libererà il misero che invoca\ne il povero che non trova aiuto.\nAbbia pietà del debole e del misero\ne salvi la vita dei miseri.\nR."
+     "fonte": "",
+     "testo": "Dal Sal 71 (72)\nR.\nTi adoreranno, Signore, tutti i popoli della terra.\nO Dio, affida al re il tuo diritto,\nal figlio di re la tua giustizia;\negli giudichi il tuo popolo secondo giustizia\ne i tuoi poveri secondo il diritto.\nR.\nNei suoi giorni fiorisca il giusto\ne abbondi la pace,\nfinché non si spenga la luna.\nE dòmini da mare a mare,\ndal fiume sino ai confini della terra.\nR.\nI re di Tarsis e delle isole portino tributi,\ni re di Saba e di Seba offrano doni.\nTutti i re si prostrino a lui,\nlo servano tutte le genti.\nR.\nPerché egli libererà il misero che invoca\ne il povero che non trova aiuto.\nAbbia pietà del debole e del misero\ne salvi la vita dei miseri.\nR."
     },
     {
      "nome": "Seconda lettura",
      "fonte": "Dalla lettera di san Paolo apostolo agli Efesìni",
-     "testo": "5-6\nFratelli, penso che abbiate sentito parlare del ministero della grazia di Dio, a me affidato a vostro favore: per rivelazione mi è stato fatto conoscere il mistero.\nEsso non è stato manifestato agli uomini delle precedenti generazioni come ora è stato rivelato ai suoi santi apostoli e profeti per mezzo dello Spirito: che le genti sono chiamate, in Cristo Gesù, a condividere la stessa eredità, a formare lo stesso corpo e ad essere partecipi della stessa promessa per mezzo del Vangelo."
+     "testo": "5-6\nFratelli, penso che abbiate sentito parlare del ministero della grazia di Dio, a me affidato a vostro favore: per rivelazione mi è stato fatto conoscere il mistero.\nEsso non è stato manifestato agli uomini delle precedenti generazioni come ora è stato rivelato ai suoi santi apostoli e profeti per mezzo dello Spirito: che le genti sono chiamate, in Cristo Gesù, a condividere la stessa eredità, a formare lo stesso corpo e ad essere partecipi della stessa promessa per mezzo del Vangelo.",
+     "riferimento": "Ef 3,2-3a"
     },
     {
      "nome": "Canto al Vangelo",
      "fonte": "",
-     "testo": "Alleluia, alleluia.\nAbbiamo visto la sua stella in oriente\ne siamo venuti per adorare il Signore. (Cf.\nAlleluia."
+     "testo": "Alleluia, alleluia.\nAbbiamo visto la sua stella in oriente\ne siamo venuti per adorare il Signore. (Cf.\nAlleluia.",
+     "riferimento": "Mt 2,2"
     },
     {
      "nome": "Vangelo",
      "fonte": "Dal Vangelo secondo Matteo",
      "testo": "Nato Gesù a Betlemme di Giudea, al tempo del re Erode, ecco, alcuni Magi vennero da oriente a Gerusalemme e dicevano: «Dov'è colui che è nato, il re dei Giudei? Abbiamo visto spuntare la sua stella e siamo venuti ad adorarlo». All'udire questo, il re Erode restò turbato e con lui tutta Gerusalemme. Riuniti tutti i capi dei sacerdoti e gli scribi del popolo, si informava da loro sul luogo in cui doveva nascere il Cristo. Gli risposero: «A Betlemme di Giudea, perché così è scritto per mezzo del profeta: \"E tu, Betlemme, terra di Giuda, non sei davvero l'ultima delle città principali di Giuda: da te infatti uscirà un capo che sarà il pastore del mio popolo, Israele\"».\nAllora Erode, chiamati segretamente i Magi, si fece dire da loro con esattezza il tempo in cui era apparsa la stella e li inviò a Betlemme dicendo: «Andate e informatevi accuratamente sul bambino e, quando l'avrete trovato, fatemelo sapere, perché anch'io venga ad adorarlo».\nUdito il re, essi partirono. Ed ecco, la stella, che avevano visto spuntare, li precedeva, finché giunse e si fermò sopra il luogo dove si trovava il bambino. Al vedere la stella, provarono una gioia grandissima. Entrati nella casa, videro il bambino con Maria sua madre, si prostrarono e lo adorarono. Poi aprirono i loro scrigni e gli offrirono in dono oro, incenso e mirra. Avvertiti in sogno di non tornare da Erode, per un'altra strada fecero ritorno al loro paese.",
      "riferimento": "Mt 2,1-12"
+    }
+   ],
+   "messe": [
+    {
+     "chiave": "messa_1",
+     "etichetta": "Messa 1",
+     "badge": "MESSA 1",
+     "momento": "giorno",
+     "riferimento": "Mt 2,1-12",
+     "vangelo": "Nato Gesù a Betlemme di Giudea, al tempo del re Erode, ecco, alcuni Magi vennero da oriente a Gerusalemme e dicevano: «Dov'è colui che è nato, il re dei Giudei? Abbiamo visto spuntare la sua stella e siamo venuti ad adorarlo». All'udire questo, il re Erode restò turbato e con lui tutta Gerusalemme. Riuniti tutti i capi dei sacerdoti e gli scribi del popolo, si informava da loro sul luogo in cui doveva nascere il Cristo. Gli risposero: «A Betlemme di Giudea, perché così è scritto per mezzo del profeta: \"E tu, Betlemme, terra di Giuda, non sei davvero l'ultima delle città principali di Giuda: da te infatti uscirà un capo che sarà il pastore del mio popolo, Israele\"».\nAllora Erode, chiamati segretamente i Magi, si fece dire da loro con esattezza il tempo in cui era apparsa la stella e li inviò a Betlemme dicendo: «Andate e informatevi accuratamente sul bambino e, quando l'avrete trovato, fatemelo sapere, perché anch'io venga ad adorarlo».\nUdito il re, essi partirono. Ed ecco, la stella, che avevano visto spuntare, li precedeva, finché giunse e si fermò sopra il luogo dove si trovava il bambino. Al vedere la stella, provarono una gioia grandissima. Entrati nella casa, videro il bambino con Maria sua madre, si prostrarono e lo adorarono. Poi aprirono i loro scrigni e gli offrirono in dono oro, incenso e mirra. Avvertiti in sogno di non tornare da Erode, per un'altra strada fecero ritorno al loro paese.",
+     "letture": [
+      {
+       "nome": "Prima lettura",
+       "fonte": "Dal libro del profeta Isaìa",
+       "testo": "Àlzati, rivestiti di luce, perché viene la tua luce,\nla gloria del Signore brilla sopra di te.\nPoiché, ecco, la tenebra ricopre la terra,\nnebbia fitta avvolge i popoli;\nma su di te risplende il Signore,\nla sua gloria appare su di te.\nCammineranno le genti alla tua luce,\ni re allo splendore del tuo sorgere.\nAlza gli occhi intorno e guarda:\ntutti costoro si sono radunati, vengono a te.\nI tuoi figli vengono da lontano,\nle tue figlie sono portate in braccio.\nAllora guarderai e sarai raggiante,\npalpiterà e si dilaterà il tuo cuore,\nperché l'abbondanza del mare si riverserà su di te,\nverrà a te la ricchezza delle genti.\nUno stuolo di cammelli ti invaderà,\ndromedari di Màdian e di Efa,\ntutti verranno da Saba, portando oro e incenso\ne proclamando le glorie del Signore.",
+       "riferimento": "Is 60,1-6"
+      },
+      {
+       "nome": "Salmo responsoriale",
+       "fonte": "",
+       "testo": "Dal Sal 71 (72)\nR.\nTi adoreranno, Signore, tutti i popoli della terra.\nO Dio, affida al re il tuo diritto,\nal figlio di re la tua giustizia;\negli giudichi il tuo popolo secondo giustizia\ne i tuoi poveri secondo il diritto.\nR.\nNei suoi giorni fiorisca il giusto\ne abbondi la pace,\nfinché non si spenga la luna.\nE dòmini da mare a mare,\ndal fiume sino ai confini della terra.\nR.\nI re di Tarsis e delle isole portino tributi,\ni re di Saba e di Seba offrano doni.\nTutti i re si prostrino a lui,\nlo servano tutte le genti.\nR.\nPerché egli libererà il misero che invoca\ne il povero che non trova aiuto.\nAbbia pietà del debole e del misero\ne salvi la vita dei miseri.\nR."
+      },
+      {
+       "nome": "Seconda lettura",
+       "fonte": "Dalla lettera di san Paolo apostolo agli Efesìni",
+       "testo": "5-6\nFratelli, penso che abbiate sentito parlare del ministero della grazia di Dio, a me affidato a vostro favore: per rivelazione mi è stato fatto conoscere il mistero.\nEsso non è stato manifestato agli uomini delle precedenti generazioni come ora è stato rivelato ai suoi santi apostoli e profeti per mezzo dello Spirito: che le genti sono chiamate, in Cristo Gesù, a condividere la stessa eredità, a formare lo stesso corpo e ad essere partecipi della stessa promessa per mezzo del Vangelo.",
+       "riferimento": "Ef 3,2-3a"
+      },
+      {
+       "nome": "Canto al Vangelo",
+       "fonte": "",
+       "testo": "Alleluia, alleluia.\nAbbiamo visto la sua stella in oriente\ne siamo venuti per adorare il Signore. (Cf.\nAlleluia.",
+       "riferimento": "Mt 2,2"
+      },
+      {
+       "nome": "Vangelo",
+       "fonte": "Dal Vangelo secondo Matteo",
+       "testo": "Nato Gesù a Betlemme di Giudea, al tempo del re Erode, ecco, alcuni Magi vennero da oriente a Gerusalemme e dicevano: «Dov'è colui che è nato, il re dei Giudei? Abbiamo visto spuntare la sua stella e siamo venuti ad adorarlo». All'udire questo, il re Erode restò turbato e con lui tutta Gerusalemme. Riuniti tutti i capi dei sacerdoti e gli scribi del popolo, si informava da loro sul luogo in cui doveva nascere il Cristo. Gli risposero: «A Betlemme di Giudea, perché così è scritto per mezzo del profeta: \"E tu, Betlemme, terra di Giuda, non sei davvero l'ultima delle città principali di Giuda: da te infatti uscirà un capo che sarà il pastore del mio popolo, Israele\"».\nAllora Erode, chiamati segretamente i Magi, si fece dire da loro con esattezza il tempo in cui era apparsa la stella e li inviò a Betlemme dicendo: «Andate e informatevi accuratamente sul bambino e, quando l'avrete trovato, fatemelo sapere, perché anch'io venga ad adorarlo».\nUdito il re, essi partirono. Ed ecco, la stella, che avevano visto spuntare, li precedeva, finché giunse e si fermò sopra il luogo dove si trovava il bambino. Al vedere la stella, provarono una gioia grandissima. Entrati nella casa, videro il bambino con Maria sua madre, si prostrarono e lo adorarono. Poi aprirono i loro scrigni e gli offrirono in dono oro, incenso e mirra. Avvertiti in sogno di non tornare da Erode, per un'altra strada fecero ritorno al loro paese.",
+       "riferimento": "Mt 2,1-12"
+      }
+     ]
+    },
+    {
+     "chiave": "messa_2",
+     "etichetta": "Messa 2",
+     "badge": "MESSA 2",
+     "momento": "altro",
+     "riferimento": "Gv 1,43-51",
+     "vangelo": "In quel tempo, Gesù volle partire per la Galilea; trovò Filippo e gli disse: «Seguimi!». Filippo era di Betsàida, la città di Andrea e di Pietro.\nFilippo trovò Natanaèle e gli disse: «Abbiamo trovato colui del quale hanno scritto Mosè, nella Legge, e i Profeti: Gesù, il figlio di Giuseppe, di Nàzaret». Natanaèle gli disse: «Da Nàzaret può venire qualcosa di buono?». Filippo gli rispose: «Vieni e vedi».\nGesù intanto, visto Natanaèle che gli veniva incontro, disse di lui: «Ecco davvero un Israelita in cui non c'è falsità». Natanaèle gli domandò: «Come mi conosci?». Gli rispose Gesù: «Prima che Filippo ti chiamasse, io ti ho visto quando eri sotto l'albero di fichi». Gli replicò Natanaèle: «Rabbì, tu sei il Figlio di Dio, tu sei il re d'Israele!». Gli rispose Gesù: «Perché ti ho detto che ti avevo visto sotto l'albero di fichi, tu credi? Vedrai cose più grandi di queste!».\nPoi gli disse: «In verità, in verità io vi dico: vedrete il cielo aperto e gli angeli di Dio salire e scendere sopra il Figlio dell'uomo».",
+     "letture": [
+      {
+       "nome": "Prima lettura",
+       "fonte": "Dalla prima lettera di san Giovanni apostolo",
+       "testo": "Figlioli, questo è il messaggio che avete udito da principio: che ci amiamo gli uni gli altri. Non come Caino, che era dal Maligno e uccise suo fratello. E per quale motivo l'uccise? Perché le sue opere erano malvagie, mentre quelle di suo fratello erano giuste.\nNon meravigliatevi, fratelli, se il mondo vi odia. Noi sappiamo che siamo passati dalla morte alla vita, perché amiamo i fratelli. Chi non ama rimane nella morte. Chiunque odia il proprio fratello è omicida, e voi sapete che nessun omicida ha più la vita eterna che dimora in lui.\nIn questo abbiamo conosciuto l'amore, nel fatto che egli ha dato la sua vita per noi; quindi anche noi dobbiamo dare la vita per i fratelli. Ma se uno ha ricchezze di questo mondo e, vedendo il suo fratello in necessità, gli chiude il proprio cuore, come rimane in lui l'amore di Dio? Figlioli, non amiamo a parole né con la lingua, ma con i fatti e nella verità.\nIn questo conosceremo che siamo dalla verità e davanti a lui rassicureremo il nostro cuore, qualunque cosa esso ci rimproveri. Dio è più grande del nostro cuore e conosce ogni cosa. Carissimi, se il nostro cuore non ci rimprovera nulla, abbiamo fiducia in Dio.",
+       "riferimento": "1Gv 3,11-21"
+      },
+      {
+       "nome": "Salmo responsoriale",
+       "fonte": "",
+       "testo": "Dal Sal 99 (100)\nR.\nAcclamate il Signore, voi tutti della terra.\nAcclamate il Signore, voi tutti della terra,\nservite il Signore nella gioia,\npresentatevi a lui con esultanza.\nR.\nRiconoscete che solo il Signore è Dio:\negli ci ha fatti e noi siamo suoi,\nsuo popolo e gregge del suo pascolo.\nR.\nVarcate le sue porte con inni di grazie,\ni suoi atri con canti di lode,\nlodatelo, benedite il suo nome.\nR.\nPerché buono è il Signore,\nil suo amore è per sempre,\nla sua fedeltà di generazione in generazione.\nR."
+      },
+      {
+       "nome": "Canto al Vangelo",
+       "fonte": "",
+       "testo": "Alleluia, alleluia.\nUn giorno santo è spuntato per noi:\nvenite, popoli, adorate il Signore,\noggi una grande luce è discesa sulla terra.\nAlleluia."
+      },
+      {
+       "nome": "Vangelo",
+       "fonte": "Dal Vangelo secondo Giovanni",
+       "testo": "In quel tempo, Gesù volle partire per la Galilea; trovò Filippo e gli disse: «Seguimi!». Filippo era di Betsàida, la città di Andrea e di Pietro.\nFilippo trovò Natanaèle e gli disse: «Abbiamo trovato colui del quale hanno scritto Mosè, nella Legge, e i Profeti: Gesù, il figlio di Giuseppe, di Nàzaret». Natanaèle gli disse: «Da Nàzaret può venire qualcosa di buono?». Filippo gli rispose: «Vieni e vedi».\nGesù intanto, visto Natanaèle che gli veniva incontro, disse di lui: «Ecco davvero un Israelita in cui non c'è falsità». Natanaèle gli domandò: «Come mi conosci?». Gli rispose Gesù: «Prima che Filippo ti chiamasse, io ti ho visto quando eri sotto l'albero di fichi». Gli replicò Natanaèle: «Rabbì, tu sei il Figlio di Dio, tu sei il re d'Israele!». Gli rispose Gesù: «Perché ti ho detto che ti avevo visto sotto l'albero di fichi, tu credi? Vedrai cose più grandi di queste!».\nPoi gli disse: «In verità, in verità io vi dico: vedrete il cielo aperto e gli angeli di Dio salire e scendere sopra il Figlio dell'uomo».",
+       "riferimento": "Gv 1,43-51"
+      }
+     ]
     }
    ]
   },
@@ -244,22 +334,25 @@
     {
      "nome": "Prima lettura",
      "fonte": "Dal libro del profeta Isaìa",
-     "testo": "Àlzati, rivestiti di luce, perché viene la tua luce,\nla gloria del Signore brilla sopra di te.\nPoiché, ecco, la tenebra ricopre la terra,\nnebbia fitta avvolge i popoli;\nma su di te risplende il Signore,\nla sua gloria appare su di te.\nCammineranno le genti alla tua luce,\ni re allo splendore del tuo sorgere.\nAlza gli occhi intorno e guarda:\ntutti costoro si sono radunati, vengono a te.\nI tuoi figli vengono da lontano,\nle tue figlie sono portate in braccio.\nAllora guarderai e sarai raggiante,\npalpiterà e si dilaterà il tuo cuore,\nperché l'abbondanza del mare si riverserà su di te,\nverrà a te la ricchezza delle genti.\nUno stuolo di cammelli ti invaderà,\ndromedari di Màdian e di Efa,\ntutti verranno da Saba, portando oro e incenso\ne proclamando le glorie del Signore."
+     "testo": "Àlzati, rivestiti di luce, perché viene la tua luce,\nla gloria del Signore brilla sopra di te.\nPoiché, ecco, la tenebra ricopre la terra,\nnebbia fitta avvolge i popoli;\nma su di te risplende il Signore,\nla sua gloria appare su di te.\nCammineranno le genti alla tua luce,\ni re allo splendore del tuo sorgere.\nAlza gli occhi intorno e guarda:\ntutti costoro si sono radunati, vengono a te.\nI tuoi figli vengono da lontano,\nle tue figlie sono portate in braccio.\nAllora guarderai e sarai raggiante,\npalpiterà e si dilaterà il tuo cuore,\nperché l'abbondanza del mare si riverserà su di te,\nverrà a te la ricchezza delle genti.\nUno stuolo di cammelli ti invaderà,\ndromedari di Màdian e di Efa,\ntutti verranno da Saba, portando oro e incenso\ne proclamando le glorie del Signore.",
+     "riferimento": "Is 60,1-6"
     },
     {
      "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 71 (72)",
-     "testo": "R.\nTi adoreranno, Signore, tutti i popoli della terra.\nO Dio, affida al re il tuo diritto,\nal figlio di re la tua giustizia;\negli giudichi il tuo popolo secondo giustizia\ne i tuoi poveri secondo il diritto.\nR.\nNei suoi giorni fiorisca il giusto\ne abbondi la pace,\nfinché non si spenga la luna.\nE dòmini da mare a mare,\ndal fiume sino ai confini della terra.\nR.\nI re di Tarsis e delle isole portino tributi,\ni re di Saba e di Seba offrano doni.\nTutti i re si prostrino a lui,\nlo servano tutte le genti.\nR.\nPerché egli libererà il misero che invoca\ne il povero che non trova aiuto.\nAbbia pietà del debole e del misero\ne salvi la vita dei miseri.\nR."
+     "fonte": "",
+     "testo": "Dal Sal 71 (72)\nR.\nTi adoreranno, Signore, tutti i popoli della terra.\nO Dio, affida al re il tuo diritto,\nal figlio di re la tua giustizia;\negli giudichi il tuo popolo secondo giustizia\ne i tuoi poveri secondo il diritto.\nR.\nNei suoi giorni fiorisca il giusto\ne abbondi la pace,\nfinché non si spenga la luna.\nE dòmini da mare a mare,\ndal fiume sino ai confini della terra.\nR.\nI re di Tarsis e delle isole portino tributi,\ni re di Saba e di Seba offrano doni.\nTutti i re si prostrino a lui,\nlo servano tutte le genti.\nR.\nPerché egli libererà il misero che invoca\ne il povero che non trova aiuto.\nAbbia pietà del debole e del misero\ne salvi la vita dei miseri.\nR."
     },
     {
      "nome": "Seconda lettura",
      "fonte": "Dalla lettera di san Paolo apostolo agli Efesìni",
-     "testo": "5-6\nFratelli, penso che abbiate sentito parlare del ministero della grazia di Dio, a me affidato a vostro favore: per rivelazione mi è stato fatto conoscere il mistero.\nEsso non è stato manifestato agli uomini delle precedenti generazioni come ora è stato rivelato ai suoi santi apostoli e profeti per mezzo dello Spirito: che le genti sono chiamate, in Cristo Gesù, a condividere la stessa eredità, a formare lo stesso corpo e ad essere partecipi della stessa promessa per mezzo del Vangelo."
+     "testo": "5-6\nFratelli, penso che abbiate sentito parlare del ministero della grazia di Dio, a me affidato a vostro favore: per rivelazione mi è stato fatto conoscere il mistero.\nEsso non è stato manifestato agli uomini delle precedenti generazioni come ora è stato rivelato ai suoi santi apostoli e profeti per mezzo dello Spirito: che le genti sono chiamate, in Cristo Gesù, a condividere la stessa eredità, a formare lo stesso corpo e ad essere partecipi della stessa promessa per mezzo del Vangelo.",
+     "riferimento": "Ef 3,2-3a"
     },
     {
      "nome": "Canto al Vangelo",
      "fonte": "",
-     "testo": "Alleluia, alleluia.\nAbbiamo visto la sua stella in oriente\ne siamo venuti per adorare il Signore. (Cf.\nAlleluia."
+     "testo": "Alleluia, alleluia.\nAbbiamo visto la sua stella in oriente\ne siamo venuti per adorare il Signore. (Cf.\nAlleluia.",
+     "riferimento": "Mt 2,2"
     },
     {
      "nome": "Vangelo",
@@ -280,23 +373,93 @@
     {
      "nome": "Prima lettura",
      "fonte": "Dalla prima lettera di san Giovanni apostolo",
-     "testo": "1Gv 3,22 -\n4,6\nCarissimi, qualunque cosa chiediamo, la riceviamo da Dio, perché osserviamo i suoi comandamenti e facciamo quello che gli è gradito.\nQuesto è il suo comandamento: che crediamo nel nome del Figlio suo Gesù Cristo e ci amiamo gli uni gli altri, secondo il precetto che ci ha dato. Chi osserva i suoi comandamenti rimane in Dio e Dio in lui. In questo conosciamo che egli rimane in noi: dallo Spirito che ci ha dato.\nCarissimi, non prestate fede ad ogni spirito, ma mettete alla prova gli spiriti, per saggiare se provengono veramente da Dio, perché molti falsi profeti sono venuti nel mondo. In questo potete riconoscere lo Spirito di Dio: ogni spirito che riconosce Gesù Cristo venuto nella carne, è da Dio; ogni spirito che non riconosce Gesù, non è da Dio. Questo è lo spirito dell'anticristo che, come avete udito, viene, anzi è già nel mondo.\nVoi siete da Dio, figlioli, e avete vinto costoro, perché colui che è in voi è più grande di colui che è nel mondo. Essi sono del mondo, perciò insegnano cose del mondo e il mondo li ascolta. Noi siamo da Dio: chi conosce Dio ascolta noi; chi non è da Dio non ci ascolta. Da questo noi distinguiamo lo spirito della verità e lo spirito dell'errore."
+     "testo": "4,6\nCarissimi, qualunque cosa chiediamo, la riceviamo da Dio, perché osserviamo i suoi comandamenti e facciamo quello che gli è gradito.\nQuesto è il suo comandamento: che crediamo nel nome del Figlio suo Gesù Cristo e ci amiamo gli uni gli altri, secondo il precetto che ci ha dato. Chi osserva i suoi comandamenti rimane in Dio e Dio in lui. In questo conosciamo che egli rimane in noi: dallo Spirito che ci ha dato.\nCarissimi, non prestate fede ad ogni spirito, ma mettete alla prova gli spiriti, per saggiare se provengono veramente da Dio, perché molti falsi profeti sono venuti nel mondo. In questo potete riconoscere lo Spirito di Dio: ogni spirito che riconosce Gesù Cristo venuto nella carne, è da Dio; ogni spirito che non riconosce Gesù, non è da Dio. Questo è lo spirito dell'anticristo che, come avete udito, viene, anzi è già nel mondo.\nVoi siete da Dio, figlioli, e avete vinto costoro, perché colui che è in voi è più grande di colui che è nel mondo. Essi sono del mondo, perciò insegnano cose del mondo e il mondo li ascolta. Noi siamo da Dio: chi conosce Dio ascolta noi; chi non è da Dio non ci ascolta. Da questo noi distinguiamo lo spirito della verità e lo spirito dell'errore.",
+     "riferimento": "1Gv 3,22 -"
     },
     {
      "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 2",
-     "testo": "R.\nIl Padre ha dato al Figlio il regno di tutti i popoli.\nVoglio annunciare il decreto del Signore.\nEgli mi ha detto: «Tu sei mio figlio,\nio oggi ti ho generato.\nChiedimi e ti darò in eredità le genti\ne in tuo dominio le terre più lontane».\nR.\nE ora, siate saggi, o sovrani;\nlasciatevi correggere, o giudici della terra;\nservite il Signore con timore\ne rallegratevi con tremore.\nR."
+     "fonte": "",
+     "testo": "Dal Sal 2\nR.\nIl Padre ha dato al Figlio il regno di tutti i popoli.\nVoglio annunciare il decreto del Signore.\nEgli mi ha detto: «Tu sei mio figlio,\nio oggi ti ho generato.\nChiedimi e ti darò in eredità le genti\ne in tuo dominio le terre più lontane».\nR.\nE ora, siate saggi, o sovrani;\nlasciatevi correggere, o giudici della terra;\nservite il Signore con timore\ne rallegratevi con tremore.\nR."
     },
     {
      "nome": "Canto al Vangelo",
      "fonte": "",
-     "testo": "Alleluia, alleluia.\nGesù annunciava il vangelo del Regno,\ne guariva ogni sorta di infermità nel popolo. (Cf.\nAlleluia."
+     "testo": "Alleluia, alleluia.\nGesù annunciava il vangelo del Regno,\ne guariva ogni sorta di infermità nel popolo. (Cf.\nAlleluia.",
+     "riferimento": "Mt 4,23"
     },
     {
      "nome": "Vangelo",
      "fonte": "Dal Vangelo secondo Matteo",
      "testo": "23-25\nIn quel tempo, quando Gesù seppe che Giovanni era stato arrestato, si ritirò nella Galilea, lasciò Nàzaret e andò ad abitare a Cafàrnao, sulla riva del mare, nel territorio di Zàbulon e di Nèftali, perché si compisse ciò che era stato detto per mezzo del profeta Isaìa:\n«Terra di Zàbulon e terra di Nèftali,\nsulla via del mare, oltre il Giordano,\nGalilea delle genti!\nIl popolo che abitava nelle tenebre\nvide una grande luce,\nper quelli che abitavano in regione e ombra di morte\nuna luce è sorta».\nDa allora Gesù cominciò a predicare e a dire: «Convertitevi, perché il regno dei cieli è vicino».\nGesù percorreva tutta la Galilea, insegnando nelle loro sinagoghe, annunciando il vangelo del Regno e guarendo ogni sorta di malattie e di infermità nel popolo. La sua fama si diffuse per tutta la Siria e conducevano a lui tutti i malati, tormentati da varie malattie e dolori, indemoniati, epilettici e paralitici; ed egli li guarì. Grandi folle cominciarono a seguirlo dalla Galilea, dalla Decàpoli, da Gerusalemme, dalla Giudea e da oltre il Giordano.",
      "riferimento": "Mt 4,12-17"
+    }
+   ],
+   "messe": [
+    {
+     "chiave": "messa_1",
+     "etichetta": "Messa 1",
+     "badge": "MESSA 1",
+     "momento": "giorno",
+     "riferimento": "Mt 4,12-17",
+     "vangelo": "23-25\nIn quel tempo, quando Gesù seppe che Giovanni era stato arrestato, si ritirò nella Galilea, lasciò Nàzaret e andò ad abitare a Cafàrnao, sulla riva del mare, nel territorio di Zàbulon e di Nèftali, perché si compisse ciò che era stato detto per mezzo del profeta Isaìa:\n«Terra di Zàbulon e terra di Nèftali,\nsulla via del mare, oltre il Giordano,\nGalilea delle genti!\nIl popolo che abitava nelle tenebre\nvide una grande luce,\nper quelli che abitavano in regione e ombra di morte\nuna luce è sorta».\nDa allora Gesù cominciò a predicare e a dire: «Convertitevi, perché il regno dei cieli è vicino».\nGesù percorreva tutta la Galilea, insegnando nelle loro sinagoghe, annunciando il vangelo del Regno e guarendo ogni sorta di malattie e di infermità nel popolo. La sua fama si diffuse per tutta la Siria e conducevano a lui tutti i malati, tormentati da varie malattie e dolori, indemoniati, epilettici e paralitici; ed egli li guarì. Grandi folle cominciarono a seguirlo dalla Galilea, dalla Decàpoli, da Gerusalemme, dalla Giudea e da oltre il Giordano.",
+     "letture": [
+      {
+       "nome": "Prima lettura",
+       "fonte": "Dalla prima lettera di san Giovanni apostolo",
+       "testo": "4,6\nCarissimi, qualunque cosa chiediamo, la riceviamo da Dio, perché osserviamo i suoi comandamenti e facciamo quello che gli è gradito.\nQuesto è il suo comandamento: che crediamo nel nome del Figlio suo Gesù Cristo e ci amiamo gli uni gli altri, secondo il precetto che ci ha dato. Chi osserva i suoi comandamenti rimane in Dio e Dio in lui. In questo conosciamo che egli rimane in noi: dallo Spirito che ci ha dato.\nCarissimi, non prestate fede ad ogni spirito, ma mettete alla prova gli spiriti, per saggiare se provengono veramente da Dio, perché molti falsi profeti sono venuti nel mondo. In questo potete riconoscere lo Spirito di Dio: ogni spirito che riconosce Gesù Cristo venuto nella carne, è da Dio; ogni spirito che non riconosce Gesù, non è da Dio. Questo è lo spirito dell'anticristo che, come avete udito, viene, anzi è già nel mondo.\nVoi siete da Dio, figlioli, e avete vinto costoro, perché colui che è in voi è più grande di colui che è nel mondo. Essi sono del mondo, perciò insegnano cose del mondo e il mondo li ascolta. Noi siamo da Dio: chi conosce Dio ascolta noi; chi non è da Dio non ci ascolta. Da questo noi distinguiamo lo spirito della verità e lo spirito dell'errore.",
+       "riferimento": "1Gv 3,22 -"
+      },
+      {
+       "nome": "Salmo responsoriale",
+       "fonte": "",
+       "testo": "Dal Sal 2\nR.\nIl Padre ha dato al Figlio il regno di tutti i popoli.\nVoglio annunciare il decreto del Signore.\nEgli mi ha detto: «Tu sei mio figlio,\nio oggi ti ho generato.\nChiedimi e ti darò in eredità le genti\ne in tuo dominio le terre più lontane».\nR.\nE ora, siate saggi, o sovrani;\nlasciatevi correggere, o giudici della terra;\nservite il Signore con timore\ne rallegratevi con tremore.\nR."
+      },
+      {
+       "nome": "Canto al Vangelo",
+       "fonte": "",
+       "testo": "Alleluia, alleluia.\nGesù annunciava il vangelo del Regno,\ne guariva ogni sorta di infermità nel popolo. (Cf.\nAlleluia.",
+       "riferimento": "Mt 4,23"
+      },
+      {
+       "nome": "Vangelo",
+       "fonte": "Dal Vangelo secondo Matteo",
+       "testo": "23-25\nIn quel tempo, quando Gesù seppe che Giovanni era stato arrestato, si ritirò nella Galilea, lasciò Nàzaret e andò ad abitare a Cafàrnao, sulla riva del mare, nel territorio di Zàbulon e di Nèftali, perché si compisse ciò che era stato detto per mezzo del profeta Isaìa:\n«Terra di Zàbulon e terra di Nèftali,\nsulla via del mare, oltre il Giordano,\nGalilea delle genti!\nIl popolo che abitava nelle tenebre\nvide una grande luce,\nper quelli che abitavano in regione e ombra di morte\nuna luce è sorta».\nDa allora Gesù cominciò a predicare e a dire: «Convertitevi, perché il regno dei cieli è vicino».\nGesù percorreva tutta la Galilea, insegnando nelle loro sinagoghe, annunciando il vangelo del Regno e guarendo ogni sorta di malattie e di infermità nel popolo. La sua fama si diffuse per tutta la Siria e conducevano a lui tutti i malati, tormentati da varie malattie e dolori, indemoniati, epilettici e paralitici; ed egli li guarì. Grandi folle cominciarono a seguirlo dalla Galilea, dalla Decàpoli, da Gerusalemme, dalla Giudea e da oltre il Giordano.",
+       "riferimento": "Mt 4,12-17"
+      }
+     ]
+    },
+    {
+     "chiave": "messa_2",
+     "etichetta": "Messa 2",
+     "badge": "MESSA 2",
+     "momento": "altro",
+     "riferimento": "Mt 4,12-17",
+     "vangelo": "23-25\nIn quel tempo, quando Gesù seppe che Giovanni era stato arrestato, si ritirò nella Galilea, lasciò Nàzaret e andò ad abitare a Cafàrnao, sulla riva del mare, nel territorio di Zàbulon e di Nèftali, perché si compisse ciò che era stato detto per mezzo del profeta Isaìa:\n«Terra di Zàbulon e terra di Nèftali,\nsulla via del mare, oltre il Giordano,\nGalilea delle genti!\nIl popolo che abitava nelle tenebre\nvide una grande luce,\nper quelli che abitavano in regione e ombra di morte\nuna luce è sorta».\nDa allora Gesù cominciò a predicare e a dire: «Convertitevi, perché il regno dei cieli è vicino».\nGesù percorreva tutta la Galilea, insegnando nelle loro sinagoghe, annunciando il vangelo del Regno e guarendo ogni sorta di malattie e di infermità nel popolo. La sua fama si diffuse per tutta la Siria e conducevano a lui tutti i malati, tormentati da varie malattie e dolori, indemoniati, epilettici e paralitici; ed egli li guarì. Grandi folle cominciarono a seguirlo dalla Galilea, dalla Decàpoli, da Gerusalemme, dalla Giudea e da oltre il Giordano.",
+     "letture": [
+      {
+       "nome": "Prima lettura",
+       "fonte": "Dalla prima lettera di san Giovanni apostolo",
+       "testo": "4,6\nCarissimi, qualunque cosa chiediamo, la riceviamo da Dio, perché osserviamo i suoi comandamenti e facciamo quello che gli è gradito.\nQuesto è il suo comandamento: che crediamo nel nome del Figlio suo Gesù Cristo e ci amiamo gli uni gli altri, secondo il precetto che ci ha dato. Chi osserva i suoi comandamenti rimane in Dio e Dio in lui. In questo conosciamo che egli rimane in noi: dallo Spirito che ci ha dato.\nCarissimi, non prestate fede ad ogni spirito, ma mettete alla prova gli spiriti, per saggiare se provengono veramente da Dio, perché molti falsi profeti sono venuti nel mondo. In questo potete riconoscere lo Spirito di Dio: ogni spirito che riconosce Gesù Cristo venuto nella carne, è da Dio; ogni spirito che non riconosce Gesù, non è da Dio. Questo è lo spirito dell'anticristo che, come avete udito, viene, anzi è già nel mondo.\nVoi siete da Dio, figlioli, e avete vinto costoro, perché colui che è in voi è più grande di colui che è nel mondo. Essi sono del mondo, perciò insegnano cose del mondo e il mondo li ascolta. Noi siamo da Dio: chi conosce Dio ascolta noi; chi non è da Dio non ci ascolta. Da questo noi distinguiamo lo spirito della verità e lo spirito dell'errore.",
+       "riferimento": "1Gv 3,22 -"
+      },
+      {
+       "nome": "Salmo responsoriale",
+       "fonte": "",
+       "testo": "Dal Sal 2\nR.\nIl Padre ha dato al Figlio il regno di tutti i popoli.\nVoglio annunciare il decreto del Signore.\nEgli mi ha detto: «Tu sei mio figlio,\nio oggi ti ho generato.\nChiedimi e ti darò in eredità le genti\ne in tuo dominio le terre più lontane».\nR.\nE ora, siate saggi, o sovrani;\nlasciatevi correggere, o giudici della terra;\nservite il Signore con timore\ne rallegratevi con tremore.\nR."
+      },
+      {
+       "nome": "Canto al Vangelo",
+       "fonte": "",
+       "testo": "Alleluia, alleluia.\nGesù annunciava il vangelo del Regno,\ne guariva ogni sorta di infermità nel popolo. (Cf.\nAlleluia.",
+       "riferimento": "Mt 4,23"
+      },
+      {
+       "nome": "Vangelo",
+       "fonte": "Dal Vangelo secondo Matteo",
+       "testo": "23-25\nIn quel tempo, quando Gesù seppe che Giovanni era stato arrestato, si ritirò nella Galilea, lasciò Nàzaret e andò ad abitare a Cafàrnao, sulla riva del mare, nel territorio di Zàbulon e di Nèftali, perché si compisse ciò che era stato detto per mezzo del profeta Isaìa:\n«Terra di Zàbulon e terra di Nèftali,\nsulla via del mare, oltre il Giordano,\nGalilea delle genti!\nIl popolo che abitava nelle tenebre\nvide una grande luce,\nper quelli che abitavano in regione e ombra di morte\nuna luce è sorta».\nDa allora Gesù cominciò a predicare e a dire: «Convertitevi, perché il regno dei cieli è vicino».\nGesù percorreva tutta la Galilea, insegnando nelle loro sinagoghe, annunciando il vangelo del Regno e guarendo ogni sorta di malattie e di infermità nel popolo. La sua fama si diffuse per tutta la Siria e conducevano a lui tutti i malati, tormentati da varie malattie e dolori, indemoniati, epilettici e paralitici; ed egli li guarì. Grandi folle cominciarono a seguirlo dalla Galilea, dalla Decàpoli, da Gerusalemme, dalla Giudea e da oltre il Giordano.",
+       "riferimento": "Mt 4,12-17"
+      }
+     ]
     }
    ]
   },
@@ -311,17 +474,19 @@
     {
      "nome": "Prima lettura",
      "fonte": "Dalla prima lettera di san Giovanni apostolo",
-     "testo": "1Gv 4,7-10\nCarissimi, amiamoci gli uni gli altri, perché l'amore è da Dio: chiunque ama è stato generato da Dio e conosce Dio. Chi non ama non ha conosciuto Dio, perché Dio è amore.\nIn questo si è manifestato l'amore di Dio in noi: Dio ha mandato nel mondo il suo Figlio unigenito, perché noi avessimo la vita per mezzo di lui.\nIn questo sta l'amore: non siamo stati noi ad amare Dio, ma è lui che ha amato noi e ha mandato il suo Figlio come vittima di espiazione per i nostri peccati."
+     "testo": "Carissimi, amiamoci gli uni gli altri, perché l'amore è da Dio: chiunque ama è stato generato da Dio e conosce Dio. Chi non ama non ha conosciuto Dio, perché Dio è amore.\nIn questo si è manifestato l'amore di Dio in noi: Dio ha mandato nel mondo il suo Figlio unigenito, perché noi avessimo la vita per mezzo di lui.\nIn questo sta l'amore: non siamo stati noi ad amare Dio, ma è lui che ha amato noi e ha mandato il suo Figlio come vittima di espiazione per i nostri peccati.",
+     "riferimento": "1Gv 4,7-10"
     },
     {
      "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 71 (72)",
-     "testo": "R.\nTi adoreranno, Signore, tutti i popoli della terra.\nO Dio, affida al re il tuo diritto,\nal figlio di re la tua giustizia;\negli giudichi il tuo popolo secondo giustizia\ne i tuoi poveri secondo il diritto.\nR.\nLe montagne portino pace al popolo\ne le colline giustizia.\nAi poveri del popolo renda giustizia,\nsalvi i figli del misero.\nR.\nNei suoi giorni fiorisca il giusto\ne abbondi la pace,\nfinché non si spenga la luna.\nE dòmini da mare a mare,\ndal fiume sino ai confini della terra.\nR."
+     "fonte": "",
+     "testo": "Dal Sal 71 (72)\nR.\nTi adoreranno, Signore, tutti i popoli della terra.\nO Dio, affida al re il tuo diritto,\nal figlio di re la tua giustizia;\negli giudichi il tuo popolo secondo giustizia\ne i tuoi poveri secondo il diritto.\nR.\nLe montagne portino pace al popolo\ne le colline giustizia.\nAi poveri del popolo renda giustizia,\nsalvi i figli del misero.\nR.\nNei suoi giorni fiorisca il giusto\ne abbondi la pace,\nfinché non si spenga la luna.\nE dòmini da mare a mare,\ndal fiume sino ai confini della terra.\nR."
     },
     {
      "nome": "Canto al Vangelo",
      "fonte": "",
-     "testo": "Alleluia, alleluia.\nIl Signore mi ha mandato a portare ai poveri il lieto annuncio,\na proclamare ai prigionieri la liberazione. (Cf.\nAlleluia."
+     "testo": "Alleluia, alleluia.\nIl Signore mi ha mandato a portare ai poveri il lieto annuncio,\na proclamare ai prigionieri la liberazione. (Cf.\nAlleluia.",
+     "riferimento": "Lc 4,18"
     },
     {
      "nome": "Vangelo",
@@ -342,17 +507,19 @@
     {
      "nome": "Prima lettura",
      "fonte": "Dalla prima lettera di san Giovanni apostolo",
-     "testo": "1Gv 4,11-18\nCarissimi, se Dio ci ha amati così, anche noi dobbiamo amarci gli uni gli altri. Nessuno mai ha visto Dio; se ci amiamo gli uni gli altri, Dio rimane in noi e l'amore di lui è perfetto in noi.\nIn questo si conosce che noi rimaniamo in lui ed egli in noi: egli ci ha donato il suo Spirito. E noi stessi abbiamo veduto e attestiamo che il Padre ha mandato il suo Figlio come salvatore del mondo. Chiunque confessa che Gesù è il Figlio di Dio, Dio rimane in lui ed egli in Dio. E noi abbiamo conosciuto e creduto l'amore che Dio ha in noi. Dio è amore; chi rimane nell'amore rimane in Dio e Dio rimane in lui.\nIn questo l'amore ha raggiunto tra noi la sua perfezione: che abbiamo fiducia nel giorno del giudizio, perché come è lui, così siamo anche noi, in questo mondo. Nell'amore non c'è timore, al contrario l'amore perfetto scaccia il timore, perché il timore suppone un castigo e chi teme non è perfetto nell'amore."
+     "testo": "Carissimi, se Dio ci ha amati così, anche noi dobbiamo amarci gli uni gli altri. Nessuno mai ha visto Dio; se ci amiamo gli uni gli altri, Dio rimane in noi e l'amore di lui è perfetto in noi.\nIn questo si conosce che noi rimaniamo in lui ed egli in noi: egli ci ha donato il suo Spirito. E noi stessi abbiamo veduto e attestiamo che il Padre ha mandato il suo Figlio come salvatore del mondo. Chiunque confessa che Gesù è il Figlio di Dio, Dio rimane in lui ed egli in Dio. E noi abbiamo conosciuto e creduto l'amore che Dio ha in noi. Dio è amore; chi rimane nell'amore rimane in Dio e Dio rimane in lui.\nIn questo l'amore ha raggiunto tra noi la sua perfezione: che abbiamo fiducia nel giorno del giudizio, perché come è lui, così siamo anche noi, in questo mondo. Nell'amore non c'è timore, al contrario l'amore perfetto scaccia il timore, perché il timore suppone un castigo e chi teme non è perfetto nell'amore.",
+     "riferimento": "1Gv 4,11-18"
     },
     {
      "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 71 (72)",
-     "testo": "R.\nTi adoreranno, Signore, tutti i popoli della terra.\nO Dio, affida al re il tuo diritto,\nal figlio di re la tua giustizia;\negli giudichi il tuo popolo secondo giustizia\ne i tuoi poveri secondo il diritto.\nR.\nI re di Tarsis e delle isole portino tributi,\ni re di Saba e di Seba offrano doni.\nTutti i re si prostrino a lui,\nlo servano tutte le genti.\nR.\nPerché egli libererà il misero che invoca\ne il povero che non trova aiuto.\nAbbia pietà del debole e del misero\ne salvi la vita dei miseri.\nR."
+     "fonte": "",
+     "testo": "Dal Sal 71 (72)\nR.\nTi adoreranno, Signore, tutti i popoli della terra.\nO Dio, affida al re il tuo diritto,\nal figlio di re la tua giustizia;\negli giudichi il tuo popolo secondo giustizia\ne i tuoi poveri secondo il diritto.\nR.\nI re di Tarsis e delle isole portino tributi,\ni re di Saba e di Seba offrano doni.\nTutti i re si prostrino a lui,\nlo servano tutte le genti.\nR.\nPerché egli libererà il misero che invoca\ne il povero che non trova aiuto.\nAbbia pietà del debole e del misero\ne salvi la vita dei miseri.\nR."
     },
     {
      "nome": "Canto al Vangelo",
      "fonte": "",
-     "testo": "Alleluia, alleluia.\nGloria a te, o Cristo, annunciato fra le genti,\ngloria a te, o Cristo, creduto nel mondo. (Cf.\n1Tm 3,16\nAlleluia."
+     "testo": "Alleluia, alleluia.\nGloria a te, o Cristo, annunciato fra le genti,\ngloria a te, o Cristo, creduto nel mondo. (Cf.\nAlleluia.",
+     "riferimento": "1Tm 3,16"
     },
     {
      "nome": "Vangelo",
@@ -365,7 +532,7 @@
   {
    "data": "2027-01-10",
    "celebrazione": "BATTESIMO DEL SIGNORE – FESTA - ANNO B",
-   "tipo": "Festa",
+   "tipo": "Domenica",
    "colore": "bianco",
    "riferimento": "Mc 1,7-11",
    "vangelo": "In quel tempo, Giovanni proclamava: «Viene dopo di me colui che è più forte di me: io non sono degno di chinarmi per slegare i lacci dei suoi sandali. Io vi ho battezzato con acqua, ma egli vi battezzerà in Spirito Santo».\nEd ecco, in quei giorni, Gesù venne da Nàzaret di Galilea e fu battezzato nel Giordano da Giovanni. E, subito, uscendo dall'acqua, vide squarciarsi i cieli e lo Spirito discendere verso di lui come una colomba. E venne una voce dal cielo: «Tu sei il Figlio mio, l'amato: in te ho posto il mio compiacimento».",
@@ -373,7 +540,8 @@
     {
      "nome": "Prima lettura",
      "fonte": "Dal libro del profeta Isaìa",
-     "testo": "Così dice il Signore:\n«O voi tutti assetati, venite all'acqua,\nvoi che non avete denaro, venite;\ncomprate e mangiate; venite, comprate\nsenza denaro, senza pagare, vino e latte.\nPerché spendete denaro per ciò che non è pane,\nil vostro guadagno per ciò che non sazia?\nSu, ascoltatemi e mangerete cose buone\ne gusterete cibi succulenti.\nPorgete l'orecchio e venite a me,\nascoltate e vivrete.\nIo stabilirò per voi un'alleanza eterna,\ni favori assicurati a Davide.\nEcco, l'ho costituito testimone fra i popoli,\nprincipe e sovrano sulle nazioni.\nEcco, tu chiamerai gente che non conoscevi;\naccorreranno a te nazioni che non ti conoscevano\na causa del Signore, tuo Dio,\ndel Santo d'Israele, che ti onora.\nCercate il Signore, mentre si fa trovare,\ninvocatelo, mentre è vicino.\nL'empio abbandoni la sua via\ne l'uomo iniquo i suoi pensieri;\nritorni al Signore che avrà misericordia di lui\ne al nostro Dio che largamente perdona.\nPerché i miei pensieri non sono i vostri pensieri,\nle vostre vie non sono le mie vie. Oracolo del Signore.\nQuanto il cielo sovrasta la terra,\ntanto le mie vie sovrastano le vostre vie,\ni miei pensieri sovrastano i vostri pensieri.\nCome infatti la pioggia e la neve scendono dal cielo\ne non vi ritornano senza avere irrigato la terra,\nsenza averla fecondata e fatta germogliare,\nperché dia il seme a chi semina\ne il pane a chi mangia,\ncosì sarà della mia parola uscita dalla mia bocca:\nnon ritornerà a me senza effetto,\nsenza aver operato ciò che desidero\ne senza aver compiuto ciò per cui l'ho mandata»."
+     "testo": "Così dice il Signore:\n«O voi tutti assetati, venite all'acqua,\nvoi che non avete denaro, venite;\ncomprate e mangiate; venite, comprate\nsenza denaro, senza pagare, vino e latte.\nPerché spendete denaro per ciò che non è pane,\nil vostro guadagno per ciò che non sazia?\nSu, ascoltatemi e mangerete cose buone\ne gusterete cibi succulenti.\nPorgete l'orecchio e venite a me,\nascoltate e vivrete.\nIo stabilirò per voi un'alleanza eterna,\ni favori assicurati a Davide.\nEcco, l'ho costituito testimone fra i popoli,\nprincipe e sovrano sulle nazioni.\nEcco, tu chiamerai gente che non conoscevi;\naccorreranno a te nazioni che non ti conoscevano\na causa del Signore, tuo Dio,\ndel Santo d'Israele, che ti onora.\nCercate il Signore, mentre si fa trovare,\ninvocatelo, mentre è vicino.\nL'empio abbandoni la sua via\ne l'uomo iniquo i suoi pensieri;\nritorni al Signore che avrà misericordia di lui\ne al nostro Dio che largamente perdona.\nPerché i miei pensieri non sono i vostri pensieri,\nle vostre vie non sono le mie vie. Oracolo del Signore.\nQuanto il cielo sovrasta la terra,\ntanto le mie vie sovrastano le vostre vie,\ni miei pensieri sovrastano i vostri pensieri.\nCome infatti la pioggia e la neve scendono dal cielo\ne non vi ritornano senza avere irrigato la terra,\nsenza averla fecondata e fatta germogliare,\nperché dia il seme a chi semina\ne il pane a chi mangia,\ncosì sarà della mia parola uscita dalla mia bocca:\nnon ritornerà a me senza effetto,\nsenza aver operato ciò che desidero\ne senza aver compiuto ciò per cui l'ho mandata».",
+     "riferimento": "Is 55,1-11"
     },
     {
      "nome": "Salmo responsoriale",
@@ -383,7 +551,8 @@
     {
      "nome": "Seconda lettura",
      "fonte": "Dalla prima lettera di san Giovanni apostolo",
-     "testo": "1Gv 5,1-9\nCarissimi, chiunque crede che Gesù è il Cristo, è stato generato da Dio; e chi ama colui che ha generato, ama anche chi da lui è stato generato. In questo conosciamo di amare i figli di Dio: quando amiamo Dio e osserviamo i suoi comandamenti. In questo infatti consiste l'amore di Dio, nell'osservare i suoi comandamenti; e i suoi comandamenti non sono gravosi. Chiunque è stato generato da Dio vince il mondo; e questa è la vittoria che ha vinto il mondo: la nostra fede.\nE chi è che vince il mondo se non chi crede che Gesù è il Figlio di Dio? Egli è colui che è venuto con acqua e sangue, Gesù Cristo; non con l'acqua soltanto, ma con l'acqua e con il sangue. Ed è lo Spirito che dà testimonianza, perché lo Spirito è la verità. Poiché tre sono quelli che danno testimonianza: lo Spirito, l'acqua e il sangue, e questi tre sono concordi. Se accettiamo la testimonianza degli uomini, la testimonianza di Dio è superiore: e questa è la testimonianza di Dio, che egli ha dato riguardo al proprio Figlio."
+     "testo": "Carissimi, chiunque crede che Gesù è il Cristo, è stato generato da Dio; e chi ama colui che ha generato, ama anche chi da lui è stato generato. In questo conosciamo di amare i figli di Dio: quando amiamo Dio e osserviamo i suoi comandamenti. In questo infatti consiste l'amore di Dio, nell'osservare i suoi comandamenti; e i suoi comandamenti non sono gravosi. Chiunque è stato generato da Dio vince il mondo; e questa è la vittoria che ha vinto il mondo: la nostra fede.\nE chi è che vince il mondo se non chi crede che Gesù è il Figlio di Dio? Egli è colui che è venuto con acqua e sangue, Gesù Cristo; non con l'acqua soltanto, ma con l'acqua e con il sangue. Ed è lo Spirito che dà testimonianza, perché lo Spirito è la verità. Poiché tre sono quelli che danno testimonianza: lo Spirito, l'acqua e il sangue, e questi tre sono concordi. Se accettiamo la testimonianza degli uomini, la testimonianza di Dio è superiore: e questa è la testimonianza di Dio, che egli ha dato riguardo al proprio Figlio.",
+     "riferimento": "1Gv 5,1-9"
     },
     {
      "nome": "Canto al Vangelo",
@@ -409,17 +578,19 @@
     {
      "nome": "Prima lettura",
      "fonte": "Dalla lettera agli Ebrei",
-     "testo": "Dio, che molte volte e in diversi modi nei tempi antichi aveva parlato ai padri per mezzo dei profeti, ultimamente, in questi giorni, ha parlato a noi per mezzo del Figlio, che ha stabilito erede di tutte le cose e mediante il quale ha fatto anche il mondo.\nEgli è irradiazione della sua gloria e impronta della sua sostanza, e tutto sostiene con la sua parola potente. Dopo aver compiuto la purificazione dei peccati, sedette alla destra della maestà nell'alto dei cieli, divenuto tanto superiore agli angeli quanto più eccellente del loro è il nome che ha ereditato.\nInfatti, a quale degli angeli Dio ha mai detto:\n«Tu sei mio figlio, oggi ti ho generato»?\ne ancora:\n«Io sarò per lui padre\ned egli sarà per me figlio»?\nQuando invece introduce il primogenito nel mondo, dice:\n«Lo adorino tutti gli angeli di Dio»."
+     "testo": "Dio, che molte volte e in diversi modi nei tempi antichi aveva parlato ai padri per mezzo dei profeti, ultimamente, in questi giorni, ha parlato a noi per mezzo del Figlio, che ha stabilito erede di tutte le cose e mediante il quale ha fatto anche il mondo.\nEgli è irradiazione della sua gloria e impronta della sua sostanza, e tutto sostiene con la sua parola potente. Dopo aver compiuto la purificazione dei peccati, sedette alla destra della maestà nell'alto dei cieli, divenuto tanto superiore agli angeli quanto più eccellente del loro è il nome che ha ereditato.\nInfatti, a quale degli angeli Dio ha mai detto:\n«Tu sei mio figlio, oggi ti ho generato»?\ne ancora:\n«Io sarò per lui padre\ned egli sarà per me figlio»?\nQuando invece introduce il primogenito nel mondo, dice:\n«Lo adorino tutti gli angeli di Dio».",
+     "riferimento": "Eb 1,1-6"
     },
     {
      "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 96 (97)",
-     "testo": "R.\nAdoriamo il Signore insieme ai suoi angeli.\nIl Signore regna: esulti la terra,\ngioiscano le isole tutte.\nGiustizia e diritto sostengono il suo trono.\nR.\nAnnunciano I cieli la sua giustizia,\ne tutti i popoli vedono la sua gloria.\nA lui si prostrino tutti gli dèi!\nR.\nPerché tu, Signore,\nsei l'Altissimo su tutta la terra,\neccelso su tutti gli dèi.\nR."
+     "fonte": "",
+     "testo": "Dal Sal 96 (97)\nR.\nAdoriamo il Signore insieme ai suoi angeli.\nIl Signore regna: esulti la terra,\ngioiscano le isole tutte.\nGiustizia e diritto sostengono il suo trono.\nR.\nAnnunciano I cieli la sua giustizia,\ne tutti i popoli vedono la sua gloria.\nA lui si prostrino tutti gli dèi!\nR.\nPerché tu, Signore,\nsei l'Altissimo su tutta la terra,\neccelso su tutti gli dèi.\nR."
     },
     {
      "nome": "Canto al Vangelo",
      "fonte": "",
-     "testo": "Alleluia, alleluia.\nIl regno di Dio è vicino, dice il Signore:\nconvertitevi e credete nel Vangelo. (\nAlleluia."
+     "testo": "Alleluia, alleluia.\nIl regno di Dio è vicino, dice il Signore:\nconvertitevi e credete nel Vangelo. (\nAlleluia.",
+     "riferimento": "Mc 1,15"
     },
     {
      "nome": "Vangelo",
@@ -440,17 +611,19 @@
     {
      "nome": "Prima lettura",
      "fonte": "Dalla lettera agli Ebrei",
-     "testo": "Fratelli, non certo a degli angeli Dio ha sottomesso il mondo futuro, del quale parliamo. Anzi, in un passo della Scrittura qualcuno ha dichiarato:\n«Che cos'è l'uomo perché di lui ti ricordi\no il figlio dell'uomo perché tu te ne curi?\nDi poco l'hai fatto inferiore agli angeli,\ndi gloria e di onore l'hai coronato\ne hai messo ogni cosa sotto i suoi piedi».\nAvendo sottomesso a lui tutte le cose, nulla ha lasciato che non gli fosse sottomesso. Al momento presente però non vediamo ancora che ogni cosa sia a lui sottomessa. Tuttavia quel Gesù, che fu fatto di poco inferiore agli angeli, lo vediamo coronato di gloria e di onore a causa della morte che ha sofferto, perché per la grazia di Dio egli provasse la morte a vantaggio di tutti.\nConveniva infatti che Dio - per il quale e mediante il quale esistono tutte le cose, lui che conduce molti figli alla gloria - rendesse perfetto per mezzo delle sofferenze il capo che guida alla salvezza. Infatti, colui che santifica e coloro che sono santificati provengono tutti da una stessa origine; per questo non si vergogna di chiamarli fratelli, dicendo:\n«Annuncerò il tuo nome ai miei fratelli,\nin mezzo all'assemblea canterò le tue lodi»."
+     "testo": "Fratelli, non certo a degli angeli Dio ha sottomesso il mondo futuro, del quale parliamo. Anzi, in un passo della Scrittura qualcuno ha dichiarato:\n«Che cos'è l'uomo perché di lui ti ricordi\no il figlio dell'uomo perché tu te ne curi?\nDi poco l'hai fatto inferiore agli angeli,\ndi gloria e di onore l'hai coronato\ne hai messo ogni cosa sotto i suoi piedi».\nAvendo sottomesso a lui tutte le cose, nulla ha lasciato che non gli fosse sottomesso. Al momento presente però non vediamo ancora che ogni cosa sia a lui sottomessa. Tuttavia quel Gesù, che fu fatto di poco inferiore agli angeli, lo vediamo coronato di gloria e di onore a causa della morte che ha sofferto, perché per la grazia di Dio egli provasse la morte a vantaggio di tutti.\nConveniva infatti che Dio - per il quale e mediante il quale esistono tutte le cose, lui che conduce molti figli alla gloria - rendesse perfetto per mezzo delle sofferenze il capo che guida alla salvezza. Infatti, colui che santifica e coloro che sono santificati provengono tutti da una stessa origine; per questo non si vergogna di chiamarli fratelli, dicendo:\n«Annuncerò il tuo nome ai miei fratelli,\nin mezzo all'assemblea canterò le tue lodi».",
+     "riferimento": "Eb 2,5-12"
     },
     {
      "nome": "Salmo responsoriale",
-     "fonte": "Dal Sal 8",
-     "testo": "R.\nHai posto il tuo Figlio sopra ogni cosa.\nO Signore, Signore nostro,\nquanto è mirabile il tuo nome su tutta la terra!\nChe cosa è mai l'uomo perché di lui ti ricordi,\nil figlio dell'uomo, perché te ne curi?\nR.\nDavvero l'hai fatto poco meno di un dio,\ndi gloria e di onore lo hai coronato.\nGli hai dato potere sulle opere delle tue mani,\ntutto hai posto sotto i suoi piedi.\nR.\nTutte le greggi e gli armenti\ne anche le bestie della campagna,\ngli uccelli del cielo e i pesci del mare,\nogni essere che percorre le vie dei mari.\nR."
+     "fonte": "",
+     "testo": "Dal Sal 8\nR.\nHai posto il tuo Figlio sopra ogni cosa.\nO Signore, Signore nostro,\nquanto è mirabile il tuo nome su tutta la terra!\nChe cosa è mai l'uomo perché di lui ti ricordi,\nil figlio dell'uomo, perché te ne curi?\nR.\nDavvero l'hai fatto poco meno di un dio,\ndi gloria e di onore lo hai coronato.\nGli hai dato potere sulle opere delle tue mani,\ntutto hai posto sotto i suoi piedi.\nR.\nTutte le greggi e gli armenti\ne anche le bestie della campagna,\ngli uccelli del cielo e i pesci del mare,\nogni essere che percorre le vie dei mari.\nR."
     },
     {
      "nome": "Canto al Vangelo",
      "fonte": "",
-     "testo": "Alleluia, alleluia.\nAccogliete la parola di Dio\nnon come parola di uomini,\nma, qual è veramente, come parola di Dio. (Cf.\n1Ts 2,13\nAlleluia."
+     "testo": "Alleluia, alleluia.\nAccogliete la parola di Dio\nnon come parola di uomini,\nma, qual è veramente, come parola di Dio. (Cf.\nAlleluia.",
+     "riferimento": "1Ts 2,13"
     },
     {
      "nome": "Vangelo",
