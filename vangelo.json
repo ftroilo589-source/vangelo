@@ -1,39 +1,7 @@
 {
  "schema": 2,
- "generato": "2026-12-30T21:44+01:00",
+ "generato": "2026-12-31T03:24+01:00",
  "giorni": [
-  {
-   "data": "2026-12-30",
-   "celebrazione": "30 DICEMBRE – SESTO GIORNO FRA L'OTTAVA DI NATALE",
-   "tipo": "Feria",
-   "colore": "bianco",
-   "riferimento": "Lc 2,36-40",
-   "vangelo": "[Maria e Giuseppe portarono il bambino a Gerusalemme per presentarlo al Signore.] C'era una profetessa, Anna, figlia di Fanuèle, della tribù di Aser. Era molto avanzata in età, aveva vissuto con il marito sette anni dopo il suo matrimonio, era poi rimasta vedova e ora aveva ottantaquattro anni. Non si allontanava mai dal tempio, servendo Dio notte e giorno con digiuni e preghiere. Sopraggiunta in quel momento, si mise anche lei a lodare Dio e parlava del bambino a quanti aspettavano la redenzione di Gerusalemme. Quando ebbero adempiuto ogni cosa secondo la legge del Signore, fecero ritorno in Galilea, alla loro città di Nàzaret. Il bambino cresceva e si fortificava, pieno di sapienza, e la grazia di Dio era su di lui.",
-   "letture": [
-    {
-     "nome": "Prima lettura",
-     "fonte": "Dalla prima lettera di san Giovanni apostolo",
-     "testo": "Scrivo a voi, figlioli,\nperché vi sono stati perdonati i peccati in virtù del suo nome.\nScrivo a voi, padri,\nperché avete conosciuto colui che è da principio.\nScrivo a voi, giovani,\nperché avete vinto il Maligno.\nHo scritto a voi, figlioli,\nperché avete conosciuto il Padre.\nHo scritto a voi, padri,\nperché avete conosciuto colui che è da principio.\nHo scritto a voi, giovani,\nperché siete forti\ne la parola di Dio rimane in voi\ne avete vinto il Maligno.\nNon amate il mondo, né le cose del mondo! Se uno ama il mondo, l'amore del Padre non è in lui; perché tutto quello che è nel mondo - la concupiscenza della carne, la concupiscenza degli occhi e la superbia della vita - non viene dal Padre, ma viene dal mondo. E il mondo passa con la sua concupiscenza; ma chi fa la volontà di Dio rimane in eterno!",
-     "riferimento": "1Gv 2,12-17"
-    },
-    {
-     "nome": "Salmo responsoriale",
-     "fonte": "",
-     "testo": "Dal Sal 95 (96)\nR.\nGloria nei cieli e gioia sulla terra."
-    },
-    {
-     "nome": "Canto al Vangelo",
-     "fonte": "",
-     "testo": "Alleluia, alleluia.\nUn giorno santo è spuntato per noi:\nvenite, popoli, adorate il Signore,\noggi una grande luce è discesa sulla terra.\nAlleluia."
-    },
-    {
-     "nome": "Vangelo",
-     "fonte": "Dal Vangelo secondo Luca",
-     "testo": "[Maria e Giuseppe portarono il bambino a Gerusalemme per presentarlo al Signore.] C'era una profetessa, Anna, figlia di Fanuèle, della tribù di Aser. Era molto avanzata in età, aveva vissuto con il marito sette anni dopo il suo matrimonio, era poi rimasta vedova e ora aveva ottantaquattro anni. Non si allontanava mai dal tempio, servendo Dio notte e giorno con digiuni e preghiere. Sopraggiunta in quel momento, si mise anche lei a lodare Dio e parlava del bambino a quanti aspettavano la redenzione di Gerusalemme. Quando ebbero adempiuto ogni cosa secondo la legge del Signore, fecero ritorno in Galilea, alla loro città di Nàzaret. Il bambino cresceva e si fortificava, pieno di sapienza, e la grazia di Dio era su di lui.",
-     "riferimento": "Lc 2,36-40"
-    }
-   ]
-  },
   {
    "data": "2026-12-31",
    "celebrazione": "31 DICEMBRE - SETTIMO GIORNO FRA L'OTTAVA DI NATALE",
@@ -630,6 +598,107 @@
      "fonte": "Dal Vangelo secondo Marco",
      "testo": "In quel tempo, Gesù, entrato di sabato nella sinagoga, [a Cafàrnao,] insegnava. Ed erano stupìti del suo insegnamento: egli infatti insegnava loro come uno che ha autorità, e non come gli scribi.\nEd ecco, nella loro sinagoga vi era un uomo posseduto da uno spirito impuro e cominciò a gridare, dicendo: «Che vuoi da noi, Gesù Nazareno? Sei venuto a rovinarci? Io so chi tu sei: il santo di Dio!». E Gesù gli ordinò severamente: «Taci! Esci da lui!». E lo spirito impuro, straziandolo e gridando forte, uscì da lui.\nTutti furono presi da timore, tanto che si chiedevano a vicenda: «Che è mai questo? Un insegnamento nuovo, dato con autorità. Comanda persino agli spiriti impuri e gli obbediscono!».\nLa sua fama si diffuse subito dovunque, in tutta la regione della Galilea.",
      "riferimento": "Mc 1,21b-28"
+    }
+   ]
+  },
+  {
+   "data": "2027-01-13",
+   "celebrazione": "MERCOLEDÌ DELLA I SETTIMANA DEL TEMPO ORDINARIO",
+   "tipo": "Feria",
+   "colore": "verde",
+   "riferimento": "Mc 1,29-39",
+   "vangelo": "In quel tempo, Gesù, uscito dalla sinagoga, andò subito nella casa di Simone e Andrea, in compagnia di Giacomo e Giovanni. La suocera di Simone era a letto con la febbre e subito gli parlarono di lei. Egli si avvicinò e la fece alzare prendendola per mano; la febbre la lasciò ed ella li serviva.\nVenuta la sera, dopo il tramonto del sole, gli portavano tutti i malati e gli indemoniati. Tutta la città era riunita davanti alla porta. Guarì molti che erano affetti da varie malattie e scacciò molti demòni; ma non permetteva ai demòni di parlare, perché lo conoscevano.\nAl mattino presto si alzò quando ancora era buio e, uscito, si ritirò in un luogo deserto, e là pregava. Ma Simone e quelli che erano con lui, si misero sulle sue tracce. Lo trovarono e gli dissero: «Tutti ti cercano!». Egli disse loro: «Andiamocene altrove, nei villaggi vicini, perché io predichi anche là; per questo infatti sono venuto!».\nE andò per tutta la Galilea, predicando nelle loro sinagoghe e scacciando i demòni.",
+   "letture": [
+    {
+     "nome": "Prima lettura",
+     "fonte": "Dalla lettera agli Ebrei",
+     "testo": "Fratelli, poiché i figli hanno in comune il sangue e la carne, anche Cristo allo stesso modo ne è divenuto partecipe, per ridurre all'impotenza mediante la morte colui che della morte ha il potere, cioè il diavolo, e liberare così quelli che, per timore della morte, erano soggetti a schiavitù per tutta la vita.\nEgli infatti non si prende cura degli angeli, ma della stirpe di Abramo si prende cura. Perciò doveva rendersi in tutto simile ai fratelli, per diventare un sommo sacerdote misericordioso e degno di fede nelle cose che riguardano Dio, allo scopo di espiare i peccati del popolo. Infatti, proprio per essere stato messo alla prova e aver sofferto personalmente, egli è in grado di venire in aiuto a quelli che subiscono la prova.",
+     "riferimento": "Eb 2,14-18"
+    },
+    {
+     "nome": "Salmo responsoriale",
+     "fonte": "",
+     "testo": "Dal Sal 104 (105)\nR.\nIl Signore si è sempre ricordato della sua alleanza.\nRendete grazie al Signore e invocate il suo nome,\nproclamate fra i popoli le sue opere.\nA lui cantate, a lui inneggiate,\nmeditate tutte le sue meraviglie.\nR.\nGloriatevi del suo santo nome:\ngioisca il cuore di chi cerca il Signore.\nCercate il Signore e la sua potenza,\nricercate sempre il suo volto.\nR.\nVoi, stirpe di Abramo, suo servo,\nfigli di Giacobbe, suo eletto.\nÈ lui il Signore, nostro Dio:\nsu tutta la terra i suoi giudizi.\nR.\nSi è sempre ricordato della sua alleanza,\nparola data per mille generazioni,\ndell'alleanza stabilita con Abramo\ne del suo giuramento a Isacco.\nR."
+    },
+    {
+     "nome": "Canto al Vangelo",
+     "fonte": "",
+     "testo": "Alleluia, alleluia.\nLe mie pecore ascoltano la mia voce, dice il Signore,\ne io le conosco ed esse mi seguono. (\nAlleluia.",
+     "riferimento": "Gv 10,27"
+    },
+    {
+     "nome": "Vangelo",
+     "fonte": "Dal Vangelo secondo Marco",
+     "testo": "In quel tempo, Gesù, uscito dalla sinagoga, andò subito nella casa di Simone e Andrea, in compagnia di Giacomo e Giovanni. La suocera di Simone era a letto con la febbre e subito gli parlarono di lei. Egli si avvicinò e la fece alzare prendendola per mano; la febbre la lasciò ed ella li serviva.\nVenuta la sera, dopo il tramonto del sole, gli portavano tutti i malati e gli indemoniati. Tutta la città era riunita davanti alla porta. Guarì molti che erano affetti da varie malattie e scacciò molti demòni; ma non permetteva ai demòni di parlare, perché lo conoscevano.\nAl mattino presto si alzò quando ancora era buio e, uscito, si ritirò in un luogo deserto, e là pregava. Ma Simone e quelli che erano con lui, si misero sulle sue tracce. Lo trovarono e gli dissero: «Tutti ti cercano!». Egli disse loro: «Andiamocene altrove, nei villaggi vicini, perché io predichi anche là; per questo infatti sono venuto!».\nE andò per tutta la Galilea, predicando nelle loro sinagoghe e scacciando i demòni.",
+     "riferimento": "Mc 1,29-39"
+    }
+   ],
+   "messe": [
+    {
+     "chiave": "messa_1",
+     "etichetta": "Messa 1",
+     "badge": "MESSA 1",
+     "momento": "giorno",
+     "riferimento": "Mc 1,29-39",
+     "vangelo": "In quel tempo, Gesù, uscito dalla sinagoga, andò subito nella casa di Simone e Andrea, in compagnia di Giacomo e Giovanni. La suocera di Simone era a letto con la febbre e subito gli parlarono di lei. Egli si avvicinò e la fece alzare prendendola per mano; la febbre la lasciò ed ella li serviva.\nVenuta la sera, dopo il tramonto del sole, gli portavano tutti i malati e gli indemoniati. Tutta la città era riunita davanti alla porta. Guarì molti che erano affetti da varie malattie e scacciò molti demòni; ma non permetteva ai demòni di parlare, perché lo conoscevano.\nAl mattino presto si alzò quando ancora era buio e, uscito, si ritirò in un luogo deserto, e là pregava. Ma Simone e quelli che erano con lui, si misero sulle sue tracce. Lo trovarono e gli dissero: «Tutti ti cercano!». Egli disse loro: «Andiamocene altrove, nei villaggi vicini, perché io predichi anche là; per questo infatti sono venuto!».\nE andò per tutta la Galilea, predicando nelle loro sinagoghe e scacciando i demòni.",
+     "letture": [
+      {
+       "nome": "Prima lettura",
+       "fonte": "Dalla lettera agli Ebrei",
+       "testo": "Fratelli, poiché i figli hanno in comune il sangue e la carne, anche Cristo allo stesso modo ne è divenuto partecipe, per ridurre all'impotenza mediante la morte colui che della morte ha il potere, cioè il diavolo, e liberare così quelli che, per timore della morte, erano soggetti a schiavitù per tutta la vita.\nEgli infatti non si prende cura degli angeli, ma della stirpe di Abramo si prende cura. Perciò doveva rendersi in tutto simile ai fratelli, per diventare un sommo sacerdote misericordioso e degno di fede nelle cose che riguardano Dio, allo scopo di espiare i peccati del popolo. Infatti, proprio per essere stato messo alla prova e aver sofferto personalmente, egli è in grado di venire in aiuto a quelli che subiscono la prova.",
+       "riferimento": "Eb 2,14-18"
+      },
+      {
+       "nome": "Salmo responsoriale",
+       "fonte": "",
+       "testo": "Dal Sal 104 (105)\nR.\nIl Signore si è sempre ricordato della sua alleanza.\nRendete grazie al Signore e invocate il suo nome,\nproclamate fra i popoli le sue opere.\nA lui cantate, a lui inneggiate,\nmeditate tutte le sue meraviglie.\nR.\nGloriatevi del suo santo nome:\ngioisca il cuore di chi cerca il Signore.\nCercate il Signore e la sua potenza,\nricercate sempre il suo volto.\nR.\nVoi, stirpe di Abramo, suo servo,\nfigli di Giacobbe, suo eletto.\nÈ lui il Signore, nostro Dio:\nsu tutta la terra i suoi giudizi.\nR.\nSi è sempre ricordato della sua alleanza,\nparola data per mille generazioni,\ndell'alleanza stabilita con Abramo\ne del suo giuramento a Isacco.\nR."
+      },
+      {
+       "nome": "Canto al Vangelo",
+       "fonte": "",
+       "testo": "Alleluia, alleluia.\nLe mie pecore ascoltano la mia voce, dice il Signore,\ne io le conosco ed esse mi seguono. (\nAlleluia.",
+       "riferimento": "Gv 10,27"
+      },
+      {
+       "nome": "Vangelo",
+       "fonte": "Dal Vangelo secondo Marco",
+       "testo": "In quel tempo, Gesù, uscito dalla sinagoga, andò subito nella casa di Simone e Andrea, in compagnia di Giacomo e Giovanni. La suocera di Simone era a letto con la febbre e subito gli parlarono di lei. Egli si avvicinò e la fece alzare prendendola per mano; la febbre la lasciò ed ella li serviva.\nVenuta la sera, dopo il tramonto del sole, gli portavano tutti i malati e gli indemoniati. Tutta la città era riunita davanti alla porta. Guarì molti che erano affetti da varie malattie e scacciò molti demòni; ma non permetteva ai demòni di parlare, perché lo conoscevano.\nAl mattino presto si alzò quando ancora era buio e, uscito, si ritirò in un luogo deserto, e là pregava. Ma Simone e quelli che erano con lui, si misero sulle sue tracce. Lo trovarono e gli dissero: «Tutti ti cercano!». Egli disse loro: «Andiamocene altrove, nei villaggi vicini, perché io predichi anche là; per questo infatti sono venuto!».\nE andò per tutta la Galilea, predicando nelle loro sinagoghe e scacciando i demòni.",
+       "riferimento": "Mc 1,29-39"
+      }
+     ]
+    },
+    {
+     "chiave": "messa_2",
+     "etichetta": "Messa 2",
+     "badge": "MESSA 2",
+     "momento": "altro",
+     "riferimento": "Mc 1,29-39",
+     "vangelo": "In quel tempo, Gesù, uscito dalla sinagoga, andò subito nella casa di Simone e Andrea, in compagnia di Giacomo e Giovanni. La suocera di Simone era a letto con la febbre e subito gli parlarono di lei. Egli si avvicinò e la fece alzare prendendola per mano; la febbre la lasciò ed ella li serviva.\nVenuta la sera, dopo il tramonto del sole, gli portavano tutti i malati e gli indemoniati. Tutta la città era riunita davanti alla porta. Guarì molti che erano affetti da varie malattie e scacciò molti demòni; ma non permetteva ai demòni di parlare, perché lo conoscevano.\nAl mattino presto si alzò quando ancora era buio e, uscito, si ritirò in un luogo deserto, e là pregava. Ma Simone e quelli che erano con lui, si misero sulle sue tracce. Lo trovarono e gli dissero: «Tutti ti cercano!». Egli disse loro: «Andiamocene altrove, nei villaggi vicini, perché io predichi anche là; per questo infatti sono venuto!».\nE andò per tutta la Galilea, predicando nelle loro sinagoghe e scacciando i demòni.",
+     "letture": [
+      {
+       "nome": "Prima lettura",
+       "fonte": "Dalla lettera agli Ebrei",
+       "testo": "Fratelli, poiché i figli hanno in comune il sangue e la carne, anche Cristo allo stesso modo ne è divenuto partecipe, per ridurre all'impotenza mediante la morte colui che della morte ha il potere, cioè il diavolo, e liberare così quelli che, per timore della morte, erano soggetti a schiavitù per tutta la vita.\nEgli infatti non si prende cura degli angeli, ma della stirpe di Abramo si prende cura. Perciò doveva rendersi in tutto simile ai fratelli, per diventare un sommo sacerdote misericordioso e degno di fede nelle cose che riguardano Dio, allo scopo di espiare i peccati del popolo. Infatti, proprio per essere stato messo alla prova e aver sofferto personalmente, egli è in grado di venire in aiuto a quelli che subiscono la prova.",
+       "riferimento": "Eb 2,14-18"
+      },
+      {
+       "nome": "Salmo responsoriale",
+       "fonte": "",
+       "testo": "Dal Sal 104 (105)\nR.\nIl Signore si è sempre ricordato della sua alleanza.\nRendete grazie al Signore e invocate il suo nome,\nproclamate fra i popoli le sue opere.\nA lui cantate, a lui inneggiate,\nmeditate tutte le sue meraviglie.\nR.\nGloriatevi del suo santo nome:\ngioisca il cuore di chi cerca il Signore.\nCercate il Signore e la sua potenza,\nricercate sempre il suo volto.\nR.\nVoi, stirpe di Abramo, suo servo,\nfigli di Giacobbe, suo eletto.\nÈ lui il Signore, nostro Dio:\nsu tutta la terra i suoi giudizi.\nR.\nSi è sempre ricordato della sua alleanza,\nparola data per mille generazioni,\ndell'alleanza stabilita con Abramo\ne del suo giuramento a Isacco.\nR."
+      },
+      {
+       "nome": "Canto al Vangelo",
+       "fonte": "",
+       "testo": "Alleluia, alleluia.\nLe mie pecore ascoltano la mia voce, dice il Signore,\ne io le conosco ed esse mi seguono. (\nAlleluia.",
+       "riferimento": "Gv 10,27"
+      },
+      {
+       "nome": "Vangelo",
+       "fonte": "Dal Vangelo secondo Marco",
+       "testo": "In quel tempo, Gesù, uscito dalla sinagoga, andò subito nella casa di Simone e Andrea, in compagnia di Giacomo e Giovanni. La suocera di Simone era a letto con la febbre e subito gli parlarono di lei. Egli si avvicinò e la fece alzare prendendola per mano; la febbre la lasciò ed ella li serviva.\nVenuta la sera, dopo il tramonto del sole, gli portavano tutti i malati e gli indemoniati. Tutta la città era riunita davanti alla porta. Guarì molti che erano affetti da varie malattie e scacciò molti demòni; ma non permetteva ai demòni di parlare, perché lo conoscevano.\nAl mattino presto si alzò quando ancora era buio e, uscito, si ritirò in un luogo deserto, e là pregava. Ma Simone e quelli che erano con lui, si misero sulle sue tracce. Lo trovarono e gli dissero: «Tutti ti cercano!». Egli disse loro: «Andiamocene altrove, nei villaggi vicini, perché io predichi anche là; per questo infatti sono venuto!».\nE andò per tutta la Galilea, predicando nelle loro sinagoghe e scacciando i demòni.",
+       "riferimento": "Mc 1,29-39"
+      }
+     ]
     }
    ]
   }
