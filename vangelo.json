@@ -1,40 +1,7 @@
 {
  "schema": 2,
- "generato": "2026-12-31T04:37+01:00",
+ "generato": "2027-01-01T03:35+01:00",
  "giorni": [
-  {
-   "data": "2026-12-31",
-   "celebrazione": "31 DICEMBRE - SETTIMO GIORNO FRA L'OTTAVA DI NATALE",
-   "tipo": "Feria",
-   "colore": "bianco",
-   "riferimento": "Gv 1,1-18",
-   "vangelo": "In principio era il Verbo,\ne il Verbo era presso Dio\ne il Verbo era Dio.\nEgli era, in principio, presso Dio:\ntutto è stato fatto per mezzo di lui\ne senza di lui nulla è stato fatto di ciò che esiste.\nIn lui era la vita\ne la vita era la luce degli uomini;\nla luce splende nelle tenebre\ne le tenebre non l'hanno vinta.\nVenne un uomo mandato da Dio:\nil suo nome era Giovanni.\nEgli venne come testimone\nper dare testimonianza alla luce,\nperché tutti credessero per mezzo di lui.\nNon era lui la luce,\nma doveva dare testimonianza alla luce.\nVeniva nel mondo la luce vera,\nquella che illumina ogni uomo.\nEra nel mondo\ne il mondo è stato fatto per mezzo di lui;\neppure il mondo non lo ha riconosciuto.\nVenne fra i suoi,\ne i suoi non lo hanno accolto.\nA quanti però lo hanno accolto\nha dato potere di diventare figli di Dio:\na quelli che credono nel suo nome,\ni quali, non da sangue\nné da volere di carne\nné da volere di uomo,\nma da Dio sono stati generati.\nE il Verbo si fece carne\ne venne ad abitare in mezzo a noi;\ne noi abbiamo contemplato la sua gloria,\ngloria come del Figlio unigenito\nche viene dal Padre,\npieno di grazia e di verità.\nGiovanni gli dà testimonianza e proclama:\n«Era di lui che io dissi:\nColui che viene dopo di me\nè avanti a me,\nperché era prima di me».\nDalla sua pienezza\nnoi tutti abbiamo ricevuto:\ngrazia su grazia.\nPerché la Legge fu data per mezzo di Mosè,\nla grazia e la verità vennero per mezzo di Gesù Cristo.\nDio, nessuno lo ha mai visto:\nil Figlio unigenito, che è Dio\ned è nel seno del Padre,\nè lui che lo ha rivelato.",
-   "letture": [
-    {
-     "nome": "Prima lettura",
-     "fonte": "Dalla prima lettera di san Giovanni apostolo",
-     "testo": "Figlioli, è giunta l'ultima ora. Come avete sentito dire che l'anticristo deve venire, di fatto molti anticristi sono già venuti. Da questo conosciamo che è l'ultima ora.\nSono usciti da noi, ma non erano dei nostri; se fossero stati dei nostri, sarebbero rimasti con noi; sono usciti perché fosse manifesto che non tutti sono dei nostri.\nOra voi avete ricevuto l'unzione dal Santo, e tutti avete la conoscenza. Non vi ho scritto perché non conoscete la verità, ma perché la conoscete e perché nessuna menzogna viene dalla verità.",
-     "riferimento": "1Gv 2,18-21"
-    },
-    {
-     "nome": "Salmo responsoriale",
-     "fonte": "",
-     "testo": "Dal Sal 95 (96)\nR.\nGloria nei cieli e gioia sulla terra."
-    },
-    {
-     "nome": "Canto al Vangelo",
-     "fonte": "",
-     "testo": "Alleluia, alleluia.\nIl Verbo si fece carne\ne venne ad abitare in mezzo a noi.\nA quanti lo hanno accolto\nha dato il potere di diventare figli di Dio. (\nAlleluia.",
-     "riferimento": "Gv 1,14a.12a"
-    },
-    {
-     "nome": "Vangelo",
-     "fonte": "Dal Vangelo secondo Giovanni",
-     "testo": "In principio era il Verbo,\ne il Verbo era presso Dio\ne il Verbo era Dio.\nEgli era, in principio, presso Dio:\ntutto è stato fatto per mezzo di lui\ne senza di lui nulla è stato fatto di ciò che esiste.\nIn lui era la vita\ne la vita era la luce degli uomini;\nla luce splende nelle tenebre\ne le tenebre non l'hanno vinta.\nVenne un uomo mandato da Dio:\nil suo nome era Giovanni.\nEgli venne come testimone\nper dare testimonianza alla luce,\nperché tutti credessero per mezzo di lui.\nNon era lui la luce,\nma doveva dare testimonianza alla luce.\nVeniva nel mondo la luce vera,\nquella che illumina ogni uomo.\nEra nel mondo\ne il mondo è stato fatto per mezzo di lui;\neppure il mondo non lo ha riconosciuto.\nVenne fra i suoi,\ne i suoi non lo hanno accolto.\nA quanti però lo hanno accolto\nha dato potere di diventare figli di Dio:\na quelli che credono nel suo nome,\ni quali, non da sangue\nné da volere di carne\nné da volere di uomo,\nma da Dio sono stati generati.\nE il Verbo si fece carne\ne venne ad abitare in mezzo a noi;\ne noi abbiamo contemplato la sua gloria,\ngloria come del Figlio unigenito\nche viene dal Padre,\npieno di grazia e di verità.\nGiovanni gli dà testimonianza e proclama:\n«Era di lui che io dissi:\nColui che viene dopo di me\nè avanti a me,\nperché era prima di me».\nDalla sua pienezza\nnoi tutti abbiamo ricevuto:\ngrazia su grazia.\nPerché la Legge fu data per mezzo di Mosè,\nla grazia e la verità vennero per mezzo di Gesù Cristo.\nDio, nessuno lo ha mai visto:\nil Figlio unigenito, che è Dio\ned è nel seno del Padre,\nè lui che lo ha rivelato.",
-     "riferimento": "Gv 1,1-18"
-    }
-   ]
-  },
   {
    "data": "2027-01-01",
    "celebrazione": "MARIA SANTISSIMA MADRE DI DIO – SOLENNITÀ",
@@ -699,6 +666,39 @@
        "riferimento": "Mc 1,29-39"
       }
      ]
+    }
+   ]
+  },
+  {
+   "data": "2027-01-14",
+   "celebrazione": "GIOVEDÌ DELLA I SETTIMANA DEL TEMPO ORDINARIO",
+   "tipo": "Feria",
+   "colore": "verde",
+   "riferimento": "Mc 1,40-45",
+   "vangelo": "In quel tempo, venne da Gesù un lebbroso, che lo supplicava in ginocchio e gli diceva: «Se vuoi, puoi purificarmi!». Ne ebbe compassione, tese la mano, lo toccò e gli disse: «Lo voglio, sii purificato!». E subito la lebbra scomparve da lui ed egli fu purificato. E, ammonendolo severamente, lo cacciò via subito e gli disse: «Guarda di non dire niente a nessuno; va', invece, a mostrarti al sacerdote e offri per la tua purificazione quello che Mosè ha prescritto, come testimonianza per loro».\nMa quello si allontanò e si mise a proclamare e a divulgare il fatto, tanto che Gesù non poteva più entrare pubblicamente in una città, ma rimaneva fuori, in luoghi deserti; e venivano a lui da ogni parte.",
+   "letture": [
+    {
+     "nome": "Prima lettura",
+     "fonte": "Dalla lettera agli Ebrei",
+     "testo": "Fratelli, come dice lo Spirito Santo:\n«Oggi, se udite la sua voce,\nnon indurite i vostri cuori\ncome nel giorno della ribellione,\nil giorno della tentazione nel deserto,\ndove mi tentarono i vostri padri mettendomi alla prova,\npur avendo visto per quarant'anni le mie opere.\nPerciò mi disgustai di quella generazione\ne dissi: hanno sempre il cuore sviato.\nNon hanno conosciuto le mie vie.\nCosì ho giurato nella mia ira:\nnon entreranno nel mio riposo».\nBadate, fratelli, che non si trovi in nessuno di voi un cuore perverso e senza fede che si allontani dal Dio vivente. Esortatevi piuttosto a vicenda ogni giorno, finché dura questo oggi, perché nessuno di voi si ostini, sedotto dal peccato. Siamo infatti diventati partecipi di Cristo, a condizione di mantenere salda sino alla fine la fiducia che abbiamo avuto fin dall'inizio.",
+     "riferimento": "Eb 3,7-14"
+    },
+    {
+     "nome": "Salmo responsoriale",
+     "fonte": "",
+     "testo": "Dal Sal 94 (95)\nR.\nAscoltate oggi la voce del Signore: non indurite il vostro cuore.\nEntrate: prostràti, adoriamo,\nin ginocchio davanti al Signore che ci ha fatti.\nÈ lui il nostro Dio\ne noi il popolo del suo pascolo,\nil gregge che egli conduce.\nR.\nSe ascoltaste oggi la sua voce!\n«Non indurite il cuore come a Merìba,\ncome nel giorno di Massa nel deserto,\ndove mi tentarono i vostri padri:\nmi misero alla prova\npur avendo visto le mie opere.\nR.\nPer quarant'anni mi disgustò quella generazione\ne dissi: \"Sono un popolo dal cuore traviato,\nnon conoscono le mie vie\".\nPerciò ho giurato nella mia ira:\nnon entreranno nel luogo del mio riposo».\nR."
+    },
+    {
+     "nome": "Canto al Vangelo",
+     "fonte": "",
+     "testo": "Alleluia, alleluia.\nGesù annunciava il vangelo del Regno\ne guariva ogni sorta di malattie e infermità nel popolo. (Cf.\nAlleluia.",
+     "riferimento": "Mt 4,23"
+    },
+    {
+     "nome": "Vangelo",
+     "fonte": "Dal Vangelo secondo Marco",
+     "testo": "In quel tempo, venne da Gesù un lebbroso, che lo supplicava in ginocchio e gli diceva: «Se vuoi, puoi purificarmi!». Ne ebbe compassione, tese la mano, lo toccò e gli disse: «Lo voglio, sii purificato!». E subito la lebbra scomparve da lui ed egli fu purificato. E, ammonendolo severamente, lo cacciò via subito e gli disse: «Guarda di non dire niente a nessuno; va', invece, a mostrarti al sacerdote e offri per la tua purificazione quello che Mosè ha prescritto, come testimonianza per loro».\nMa quello si allontanò e si mise a proclamare e a divulgare il fatto, tanto che Gesù non poteva più entrare pubblicamente in una città, ma rimaneva fuori, in luoghi deserti; e venivano a lui da ogni parte.",
+     "riferimento": "Mc 1,40-45"
     }
    ]
   }
