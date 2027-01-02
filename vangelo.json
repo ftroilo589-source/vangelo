@@ -1,46 +1,7 @@
 {
  "schema": 2,
- "generato": "2027-01-01T04:44+01:00",
+ "generato": "2027-01-02T03:34+01:00",
  "giorni": [
-  {
-   "data": "2027-01-01",
-   "celebrazione": "MARIA SANTISSIMA MADRE DI DIO – SOLENNITÀ",
-   "tipo": "Solennità",
-   "colore": "bianco",
-   "riferimento": "Lc 2,16-21",
-   "vangelo": "In quel tempo, [i pastori] andarono, senza indugio, e trovarono Maria e Giuseppe e il bambino, adagiato nella mangiatoia. E dopo averlo visto, riferirono ciò che del bambino era stato detto loro.\nTutti quelli che udivano si stupirono delle cose dette loro dai pastori. Maria, da parte sua, custodiva tutte queste cose, meditandole nel suo cuore.\nI pastori se ne tornarono, glorificando e lodando Dio per tutto quello che avevano udito e visto, com'era stato detto loro.\nQuando furono compiuti gli otto giorni prescritti per la circoncisione, gli fu messo nome Gesù, come era stato chiamato dall'angelo prima che fosse concepito nel grembo.",
-   "letture": [
-    {
-     "nome": "Prima lettura",
-     "fonte": "Dal libro dei Numeri",
-     "testo": "Il Signore parlò a Mosè e disse: «Parla ad Aronne e ai suoi figli dicendo: \"Così benedirete gli Israeliti: direte loro:\nTi benedica il Signore\ne ti custodisca.\nIl Signore faccia risplendere per te il suo volto\ne ti faccia grazia.\nIl Signore rivolga a te il suo volto\ne ti conceda pace\".\nCosì porranno il mio nome sugli Israeliti e io li benedirò».",
-     "riferimento": "Nm 6,22-27"
-    },
-    {
-     "nome": "Salmo responsoriale",
-     "fonte": "",
-     "testo": "Dal Sal 66 (67)\nR.\nDio abbia pietà di noi e ci benedica.\nDio abbia pietà di noi e ci benedica,\nsu di noi faccia splendere il suo volto;\nperché si conosca sulla terra la tua via,\nla tua salvezza fra tutte le genti.\nR.\nGioiscano le nazioni e si rallegrino,\nperché tu giudichi i popoli con rettitudine,\ngoverni le nazioni sulla terra.\nR.\nTi lodino i popoli, o Dio,\nti lodino i popoli tutti.\nCi benedica Dio e lo temano\ntutti i confini della terra.\nR."
-    },
-    {
-     "nome": "Seconda lettura",
-     "fonte": "Dalla lettera di san Paolo apostolo ai Gàlati",
-     "testo": "Fratelli, quando venne la pienezza del tempo, Dio mandò il suo Figlio, nato da donna, nato sotto la Legge, per riscattare quelli che erano sotto la Legge, perché ricevessimo l'adozione a figli.\nE che voi siete figli lo prova il fatto che Dio mandò nei nostri cuori lo Spirito del suo Figlio, il quale grida: «Abbà! Padre!».\nQuindi non sei più schiavo, ma figlio e, se figlio, sei anche erede per grazia di Dio.",
-     "riferimento": "Gal 4,4-7"
-    },
-    {
-     "nome": "Canto al Vangelo",
-     "fonte": "",
-     "testo": "Alleluia, alleluia.\nMolte volte e in diversi modi nei tempi antichi\nDio ha parlato ai padri per mezzo dei profeti,\nultimamente, in questi giorni,\nha parlato a noi per mezzo del Figlio. (\nAlleluia.",
-     "riferimento": "Eb 1,1-2"
-    },
-    {
-     "nome": "Vangelo",
-     "fonte": "Dal Vangelo secondo Luca",
-     "testo": "In quel tempo, [i pastori] andarono, senza indugio, e trovarono Maria e Giuseppe e il bambino, adagiato nella mangiatoia. E dopo averlo visto, riferirono ciò che del bambino era stato detto loro.\nTutti quelli che udivano si stupirono delle cose dette loro dai pastori. Maria, da parte sua, custodiva tutte queste cose, meditandole nel suo cuore.\nI pastori se ne tornarono, glorificando e lodando Dio per tutto quello che avevano udito e visto, com'era stato detto loro.\nQuando furono compiuti gli otto giorni prescritti per la circoncisione, gli fu messo nome Gesù, come era stato chiamato dall'angelo prima che fosse concepito nel grembo.",
-     "riferimento": "Lc 2,16-21"
-    }
-   ]
-  },
   {
    "data": "2027-01-02",
    "celebrazione": "SANTI BASILIO MAGNO E GREGORIO NAZIANZENO, VESCOVI E DOTTORI DELLA CHIESA – MEMORIA",
@@ -699,6 +660,39 @@
      "fonte": "Dal Vangelo secondo Marco",
      "testo": "In quel tempo, venne da Gesù un lebbroso, che lo supplicava in ginocchio e gli diceva: «Se vuoi, puoi purificarmi!». Ne ebbe compassione, tese la mano, lo toccò e gli disse: «Lo voglio, sii purificato!». E subito la lebbra scomparve da lui ed egli fu purificato. E, ammonendolo severamente, lo cacciò via subito e gli disse: «Guarda di non dire niente a nessuno; va', invece, a mostrarti al sacerdote e offri per la tua purificazione quello che Mosè ha prescritto, come testimonianza per loro».\nMa quello si allontanò e si mise a proclamare e a divulgare il fatto, tanto che Gesù non poteva più entrare pubblicamente in una città, ma rimaneva fuori, in luoghi deserti; e venivano a lui da ogni parte.",
      "riferimento": "Mc 1,40-45"
+    }
+   ]
+  },
+  {
+   "data": "2027-01-15",
+   "celebrazione": "VENERDÌ DELLA I SETTIMANA DEL TEMPO ORDINARIO",
+   "tipo": "Feria",
+   "colore": "verde",
+   "riferimento": "Mc 2,1-12",
+   "vangelo": "Gesù entrò di nuovo a Cafàrnao, dopo alcuni giorni. Si seppe che era in casa e si radunarono tante\npersone che non vi era più posto neanche davanti alla porta; ed egli annunciava loro la Parola.\nSi recarono da lui portando un paralitico, sorretto da quattro persone. Non potendo però portarglielo innanzi, a causa della folla, scoperchiarono il tetto nel punto dove egli si trovava e, fatta un’apertura, calarono la barella su cui era adagiato il paralitico. Gesù, vedendo la loro fede, disse al paralitico: «Figlio, ti sono perdonati i peccati».\nErano seduti là alcuni scribi e pensavano in cuor loro: «Perché costui parla così? Bestemmia! Chi può perdonare i peccati, se non Dio solo?». E subito Gesù, conoscendo nel suo spirito che così pensavano tra sé, disse loro: «Perché pensate queste cose nel vostro cuore? Che cosa è più facile: dire al paralitico “Ti sono perdonati i peccati”, oppure dire “Àlzati, prendi la tua barella e cammina”? Ora, perché sappiate che il Figlio dell’uomo ha il potere di perdonare i peccati sulla terra, dico a te – disse al paralitico –: àlzati, prendi la tua barella e va’ a casa tua».\nQuello si alzò e subito prese la sua barella, sotto gli occhi di tutti se ne andò, e tutti si meravigliarono e lodavano Dio, dicendo: «Non abbiamo mai visto nulla di simile!».",
+   "letture": [
+    {
+     "nome": "Prima lettura",
+     "fonte": "Dalla lettera agli Ebrei",
+     "testo": "Fratelli, dovremmo avere il timore che, mentre rimane ancora in vigore la promessa di entrare nel suo riposo, qualcuno di voi ne sia giudicato escluso. Poiché anche noi, come quelli, abbiamo ricevuto il Vangelo: ma a loro la parola udita non giovò affatto, perché non sono rimasti uniti a quelli che avevano ascoltato con fede. Infatti noi, che abbiamo creduto, entriamo in quel riposo, come egli ha detto:\n«Così ho giurato nella mia ira:\nnon entreranno nel mio riposo!».\nQuesto, benché le sue opere fossero compiute fin dalla fondazione del mondo. Si dice infatti in un passo della Scrittura a proposito del settimo giorno: «E nel settimo giorno Dio si riposò da tutte le sue opere». E ancora in questo passo: «Non entreranno nel mio riposo!».\nAffrettiamoci dunque a entrare in quel riposo, perché nessuno cada nello stesso tipo di disobbedienza.",
+     "riferimento": "Eb 4,1-5.11"
+    },
+    {
+     "nome": "Salmo responsoriale",
+     "fonte": "",
+     "testo": "Dal Sal 77 (78)\nR.\nProclameremo le tue opere, Signore.\nCiò che abbiamo udito e conosciuto\ne i nostri padri ci hanno raccontato\nnon lo terremo nascosto ai nostri figli,\nraccontando alla generazione futura\nle azioni gloriose e potenti del Signore.\nR.\nEssi poi si alzeranno a raccontarlo ai loro figli,\nperché ripongano in Dio la loro fiducia\ne non dimentichino le opere di Dio,\nma custodiscano i suoi comandi.\nR.\nNon siano come i loro padri,\ngenerazione ribelle e ostinata,\ngenerazione dal cuore incostante\ne dallo spirito infedele a Dio.\nR."
+    },
+    {
+     "nome": "Canto al Vangelo",
+     "fonte": "",
+     "testo": "Alleluia, alleluia.\nUn grande profeta è sorto tra noi,\nDio ha visitato il suo popolo. (\nAlleluia.",
+     "riferimento": "Lc 7,16"
+    },
+    {
+     "nome": "Vangelo",
+     "fonte": "Dal Vangelo secondo Marco",
+     "testo": "Gesù entrò di nuovo a Cafàrnao, dopo alcuni giorni. Si seppe che era in casa e si radunarono tante\npersone che non vi era più posto neanche davanti alla porta; ed egli annunciava loro la Parola.\nSi recarono da lui portando un paralitico, sorretto da quattro persone. Non potendo però portarglielo innanzi, a causa della folla, scoperchiarono il tetto nel punto dove egli si trovava e, fatta un’apertura, calarono la barella su cui era adagiato il paralitico. Gesù, vedendo la loro fede, disse al paralitico: «Figlio, ti sono perdonati i peccati».\nErano seduti là alcuni scribi e pensavano in cuor loro: «Perché costui parla così? Bestemmia! Chi può perdonare i peccati, se non Dio solo?». E subito Gesù, conoscendo nel suo spirito che così pensavano tra sé, disse loro: «Perché pensate queste cose nel vostro cuore? Che cosa è più facile: dire al paralitico “Ti sono perdonati i peccati”, oppure dire “Àlzati, prendi la tua barella e cammina”? Ora, perché sappiate che il Figlio dell’uomo ha il potere di perdonare i peccati sulla terra, dico a te – disse al paralitico –: àlzati, prendi la tua barella e va’ a casa tua».\nQuello si alzò e subito prese la sua barella, sotto gli occhi di tutti se ne andò, e tutti si meravigliarono e lodavano Dio, dicendo: «Non abbiamo mai visto nulla di simile!».",
+     "riferimento": "Mc 2,1-12"
     }
    ]
   }
